@@ -1,0 +1,610 @@
+assessment_id,student_id,skill_name,proficiency_level,assessment_score,assessment_date,certificate_link,verified,projects_using_skill,years_experience,assessment_platform
+SKILL0001,STU0001,Communication,Expert,91,2025-11-29,,True,3,2.4,Codility
+SKILL0002,STU0001,Django,Intermediate,62,2025-09-02,https://certificates.com/2,True,3,1.6,Pluralsight
+SKILL0003,STU0001,C++,Intermediate,61,2025-08-25,,True,2,3.3,Pluralsight
+SKILL0004,STU0001,JavaScript,Intermediate,67,2025-08-13,,False,1,3.8,TestDome
+SKILL0005,STU0001,Data Structures,Beginner,48,2025-12-23,https://certificates.com/5,True,1,3.6,HackerRank
+SKILL0006,STU0002,Django,Beginner,59,2025-10-26,,True,1,3.6,HackerRank
+SKILL0007,STU0002,Communication,Expert,91,2025-11-01,,True,4,2.4,HackerRank
+SKILL0008,STU0002,Java,Expert,90,2025-10-19,https://certificates.com/8,True,2,2.7,LinkedIn Skill
+SKILL0009,STU0002,AWS,Advanced,76,2025-09-06,https://certificates.com/9,True,2,1.9,TestDome
+SKILL0010,STU0002,System Design,Beginner,42,2025-10-24,,True,1,2.8,TestDome
+SKILL0011,STU0002,JavaScript,Intermediate,62,2025-10-28,,True,1,3.2,Pluralsight
+SKILL0012,STU0002,Kubernetes,Expert,90,2025-12-27,,False,5,2.2,HackerRank
+SKILL0013,STU0002,Problem Solving,Beginner,40,2025-12-04,,True,3,1.7,HackerRank
+SKILL0014,STU0003,SQL,Expert,93,2025-11-04,https://certificates.com/14,True,3,1.2,TestDome
+SKILL0015,STU0003,Docker,Intermediate,61,2025-09-10,,False,3,3.4,LinkedIn Skill
+SKILL0016,STU0003,Data Structures,Expert,90,2026-01-06,https://certificates.com/16,True,4,1.5,LinkedIn Skill
+SKILL0017,STU0003,Machine Learning,Beginner,54,2026-01-07,https://certificates.com/17,False,5,2.8,LinkedIn Skill
+SKILL0018,STU0003,Java,Beginner,42,2026-01-10,https://certificates.com/18,False,1,2.3,Pluralsight
+SKILL0019,STU0003,AWS,Advanced,85,2025-11-14,,True,5,3.6,LinkedIn Skill
+SKILL0020,STU0003,React,Advanced,85,2025-11-23,,True,5,0.9,HackerRank
+SKILL0021,STU0003,Python,Advanced,89,2025-12-15,https://certificates.com/21,True,1,2.3,Pluralsight
+SKILL0022,STU0004,Data Structures,Intermediate,71,2026-01-15,,True,1,1.8,Pluralsight
+SKILL0023,STU0004,JavaScript,Expert,96,2025-12-09,https://certificates.com/23,False,2,1.6,LinkedIn Skill
+SKILL0024,STU0004,Python,Expert,91,2025-11-27,,False,5,1.6,HackerRank
+SKILL0025,STU0004,Leadership,Intermediate,75,2025-12-16,,False,5,2.4,Pluralsight
+SKILL0026,STU0004,Docker,Intermediate,70,2026-01-16,https://certificates.com/26,False,5,3.1,HackerRank
+SKILL0027,STU0004,Java,Advanced,75,2025-10-23,,False,3,1.4,HackerRank
+SKILL0028,STU0004,System Design,Intermediate,61,2025-09-01,https://certificates.com/28,True,3,0.8,HackerRank
+SKILL0029,STU0004,Problem Solving,Intermediate,61,2025-10-29,,True,4,2.1,TestDome
+SKILL0030,STU0005,SQL,Beginner,42,2025-09-17,,True,4,2.8,TestDome
+SKILL0031,STU0005,Leadership,Advanced,84,2025-07-26,https://certificates.com/31,True,5,1.8,Pluralsight
+SKILL0032,STU0005,Kubernetes,Intermediate,71,2025-10-14,https://certificates.com/32,True,2,1.7,Pluralsight
+SKILL0033,STU0005,Machine Learning,Expert,99,2025-12-16,https://certificates.com/33,False,1,0.7,LinkedIn Skill
+SKILL0034,STU0005,Docker,Beginner,47,2025-09-20,,False,2,1.9,Pluralsight
+SKILL0035,STU0005,React,Advanced,84,2025-08-23,,True,1,3.1,Pluralsight
+SKILL0036,STU0006,C++,Intermediate,68,2025-07-30,https://certificates.com/36,True,4,0.5,Pluralsight
+SKILL0037,STU0006,AWS,Intermediate,61,2025-08-27,,False,4,3.0,Codility
+SKILL0038,STU0006,Problem Solving,Beginner,59,2025-09-11,https://certificates.com/38,True,5,0.6,Pluralsight
+SKILL0039,STU0006,Django,Advanced,80,2025-11-19,https://certificates.com/39,True,1,2.8,Pluralsight
+SKILL0040,STU0007,Django,Expert,94,2025-07-30,https://certificates.com/40,False,5,3.3,Pluralsight
+SKILL0041,STU0007,SQL,Advanced,76,2025-12-11,https://certificates.com/41,True,1,1.2,HackerRank
+SKILL0042,STU0007,Python,Intermediate,68,2025-08-17,https://certificates.com/42,True,4,2.1,Codility
+SKILL0043,STU0007,Problem Solving,Intermediate,63,2025-07-22,,False,1,2.6,TestDome
+SKILL0044,STU0007,System Design,Advanced,90,2025-10-15,,True,3,3.8,LinkedIn Skill
+SKILL0045,STU0007,Algorithms,Intermediate,63,2025-12-13,https://certificates.com/45,True,5,1.8,Pluralsight
+SKILL0046,STU0007,React,Expert,98,2026-01-20,https://certificates.com/46,True,2,1.7,TestDome
+SKILL0047,STU0007,JavaScript,Beginner,50,2025-08-11,,True,1,2.6,Pluralsight
+SKILL0048,STU0008,Leadership,Beginner,59,2025-12-16,https://certificates.com/48,True,2,2.2,TestDome
+SKILL0049,STU0008,Node.js,Intermediate,74,2026-01-02,https://certificates.com/49,False,1,1.9,LinkedIn Skill
+SKILL0050,STU0008,AWS,Beginner,41,2025-07-21,,True,1,0.7,Pluralsight
+SKILL0051,STU0008,Python,Advanced,81,2025-12-29,,True,5,2.1,TestDome
+SKILL0052,STU0008,SQL,Intermediate,66,2025-08-09,,True,4,2.2,Codility
+SKILL0053,STU0009,Leadership,Expert,100,2025-10-01,https://certificates.com/53,False,1,2.8,TestDome
+SKILL0054,STU0009,Machine Learning,Expert,94,2025-10-11,https://certificates.com/54,True,3,1.2,Codility
+SKILL0055,STU0009,Communication,Intermediate,64,2025-09-20,https://certificates.com/55,False,5,2.0,Codility
+SKILL0056,STU0009,SQL,Advanced,77,2025-12-19,https://certificates.com/56,False,1,1.0,LinkedIn Skill
+SKILL0057,STU0009,Python,Advanced,76,2025-10-26,,True,2,1.4,TestDome
+SKILL0058,STU0010,JavaScript,Beginner,52,2025-08-16,https://certificates.com/58,True,4,3.8,Pluralsight
+SKILL0059,STU0010,Java,Advanced,75,2025-10-13,,True,1,2.5,LinkedIn Skill
+SKILL0060,STU0010,Python,Advanced,86,2025-12-07,https://certificates.com/60,True,3,1.3,LinkedIn Skill
+SKILL0061,STU0010,System Design,Intermediate,67,2025-07-30,https://certificates.com/61,False,1,2.3,Pluralsight
+SKILL0062,STU0010,Leadership,Advanced,78,2025-07-16,https://certificates.com/62,False,4,3.7,LinkedIn Skill
+SKILL0063,STU0010,Django,Beginner,45,2025-09-12,,False,2,1.8,Pluralsight
+SKILL0064,STU0010,Machine Learning,Intermediate,69,2025-10-19,https://certificates.com/64,True,5,2.2,TestDome
+SKILL0065,STU0011,Communication,Expert,99,2025-11-18,https://certificates.com/65,False,5,1.2,LinkedIn Skill
+SKILL0066,STU0011,React,Beginner,41,2025-09-13,https://certificates.com/66,True,2,1.7,Codility
+SKILL0067,STU0011,JavaScript,Beginner,54,2025-11-08,https://certificates.com/67,False,4,2.5,HackerRank
+SKILL0068,STU0011,Spring Boot,Advanced,85,2025-10-29,https://certificates.com/68,False,1,2.7,Pluralsight
+SKILL0069,STU0011,SQL,Expert,100,2025-12-23,,True,1,0.5,HackerRank
+SKILL0070,STU0011,C++,Beginner,44,2025-11-05,https://certificates.com/70,True,1,0.8,LinkedIn Skill
+SKILL0071,STU0011,Node.js,Advanced,83,2026-01-22,,False,1,2.6,TestDome
+SKILL0072,STU0012,Django,Intermediate,62,2026-01-02,https://certificates.com/72,True,2,2.8,TestDome
+SKILL0073,STU0012,Data Structures,Expert,100,2025-11-09,,True,3,1.6,TestDome
+SKILL0074,STU0012,React,Beginner,52,2025-12-02,https://certificates.com/74,True,3,3.7,Codility
+SKILL0075,STU0012,C++,Advanced,85,2025-11-26,,True,1,1.5,TestDome
+SKILL0076,STU0012,Problem Solving,Advanced,78,2025-07-16,,False,2,3.7,LinkedIn Skill
+SKILL0077,STU0012,System Design,Advanced,83,2025-09-10,,False,5,2.2,HackerRank
+SKILL0078,STU0012,Kubernetes,Intermediate,64,2026-01-09,https://certificates.com/78,False,2,1.0,LinkedIn Skill
+SKILL0079,STU0013,Leadership,Intermediate,65,2025-11-24,https://certificates.com/79,False,2,2.7,TestDome
+SKILL0080,STU0013,Problem Solving,Intermediate,74,2025-08-13,,False,3,3.7,LinkedIn Skill
+SKILL0081,STU0013,Python,Intermediate,69,2025-10-02,https://certificates.com/81,True,3,3.2,LinkedIn Skill
+SKILL0082,STU0013,AWS,Advanced,83,2025-10-16,https://certificates.com/82,False,1,2.2,Codility
+SKILL0083,STU0013,Algorithms,Intermediate,75,2025-10-25,,False,2,3.5,HackerRank
+SKILL0084,STU0013,SQL,Intermediate,73,2025-08-25,,True,3,0.7,LinkedIn Skill
+SKILL0085,STU0013,Java,Intermediate,73,2025-09-26,,False,1,3.5,LinkedIn Skill
+SKILL0086,STU0013,React,Expert,96,2025-12-01,https://certificates.com/86,False,2,1.7,HackerRank
+SKILL0087,STU0014,Data Structures,Expert,97,2025-09-28,https://certificates.com/87,True,4,2.0,HackerRank
+SKILL0088,STU0014,Communication,Beginner,44,2025-11-21,,True,4,1.8,LinkedIn Skill
+SKILL0089,STU0014,Docker,Advanced,87,2025-12-16,https://certificates.com/89,False,4,2.4,TestDome
+SKILL0090,STU0014,System Design,Advanced,79,2025-10-02,,False,4,3.3,LinkedIn Skill
+SKILL0091,STU0014,C++,Beginner,45,2025-07-26,https://certificates.com/91,True,1,3.3,TestDome
+SKILL0092,STU0014,Django,Advanced,81,2025-12-27,,True,2,1.3,Pluralsight
+SKILL0093,STU0014,Python,Advanced,90,2025-07-22,,True,5,0.8,Pluralsight
+SKILL0094,STU0014,Spring Boot,Expert,97,2025-10-06,https://certificates.com/94,True,3,0.8,HackerRank
+SKILL0095,STU0015,JavaScript,Intermediate,73,2025-08-18,,True,3,3.6,TestDome
+SKILL0096,STU0015,Machine Learning,Advanced,86,2025-09-09,,False,2,1.3,LinkedIn Skill
+SKILL0097,STU0015,React,Beginner,48,2025-08-18,,True,1,1.1,Codility
+SKILL0098,STU0015,Node.js,Expert,96,2025-09-22,,True,4,1.4,LinkedIn Skill
+SKILL0099,STU0015,SQL,Advanced,88,2025-11-29,https://certificates.com/99,True,5,2.0,LinkedIn Skill
+SKILL0100,STU0015,Python,Beginner,52,2025-08-15,https://certificates.com/100,False,1,1.9,Pluralsight
+SKILL0101,STU0015,Java,Advanced,81,2026-01-20,https://certificates.com/101,True,4,2.5,TestDome
+SKILL0102,STU0015,Leadership,Advanced,89,2025-12-29,https://certificates.com/102,False,3,0.7,Pluralsight
+SKILL0103,STU0016,Spring Boot,Beginner,45,2025-10-20,https://certificates.com/103,False,5,1.2,HackerRank
+SKILL0104,STU0016,Leadership,Intermediate,69,2025-08-14,,False,1,1.4,Codility
+SKILL0105,STU0016,Algorithms,Expert,95,2025-12-23,https://certificates.com/105,True,5,2.9,Codility
+SKILL0106,STU0016,SQL,Beginner,43,2025-10-29,https://certificates.com/106,True,5,1.1,Pluralsight
+SKILL0107,STU0016,Java,Advanced,78,2025-08-01,https://certificates.com/107,True,1,1.3,Pluralsight
+SKILL0108,STU0016,Machine Learning,Advanced,77,2025-10-13,https://certificates.com/108,False,1,2.7,LinkedIn Skill
+SKILL0109,STU0016,Problem Solving,Beginner,43,2026-01-09,https://certificates.com/109,True,5,2.3,Codility
+SKILL0110,STU0017,JavaScript,Intermediate,66,2026-01-15,,True,3,3.5,HackerRank
+SKILL0111,STU0017,Spring Boot,Advanced,82,2025-09-06,https://certificates.com/111,False,4,1.8,Pluralsight
+SKILL0112,STU0017,Algorithms,Expert,91,2025-08-08,,True,1,3.2,Pluralsight
+SKILL0113,STU0017,Docker,Expert,94,2025-09-10,,True,5,3.2,LinkedIn Skill
+SKILL0114,STU0017,Communication,Beginner,42,2025-10-01,,True,5,4.0,LinkedIn Skill
+SKILL0115,STU0017,C++,Intermediate,63,2025-10-09,https://certificates.com/115,True,1,2.1,HackerRank
+SKILL0116,STU0018,Kubernetes,Intermediate,70,2025-11-21,,True,2,3.6,TestDome
+SKILL0117,STU0018,Node.js,Expert,95,2025-07-30,,True,5,2.1,Pluralsight
+SKILL0118,STU0018,AWS,Intermediate,67,2025-12-29,,True,4,3.3,Pluralsight
+SKILL0119,STU0018,Docker,Advanced,78,2025-12-11,https://certificates.com/119,True,3,2.8,TestDome
+SKILL0120,STU0018,Machine Learning,Beginner,56,2025-08-20,,False,2,2.0,Codility
+SKILL0121,STU0019,Java,Advanced,82,2026-01-03,https://certificates.com/121,True,3,1.4,Pluralsight
+SKILL0122,STU0019,Python,Intermediate,70,2025-10-20,,True,4,2.5,LinkedIn Skill
+SKILL0123,STU0019,Communication,Intermediate,73,2025-09-04,,True,5,1.5,Pluralsight
+SKILL0124,STU0019,Data Structures,Beginner,43,2025-09-05,https://certificates.com/124,True,4,3.8,TestDome
+SKILL0125,STU0019,System Design,Expert,90,2026-01-12,https://certificates.com/125,True,3,2.0,Pluralsight
+SKILL0126,STU0019,Leadership,Expert,97,2025-08-21,https://certificates.com/126,True,4,1.5,Pluralsight
+SKILL0127,STU0019,Node.js,Beginner,58,2025-08-30,https://certificates.com/127,False,1,4.0,LinkedIn Skill
+SKILL0128,STU0019,Problem Solving,Beginner,40,2025-11-18,https://certificates.com/128,True,4,1.9,Codility
+SKILL0129,STU0020,Machine Learning,Intermediate,72,2026-01-03,https://certificates.com/129,True,4,1.6,Codility
+SKILL0130,STU0020,System Design,Expert,98,2025-11-09,,True,2,0.9,Pluralsight
+SKILL0131,STU0020,Problem Solving,Expert,97,2025-10-31,https://certificates.com/131,True,4,0.5,TestDome
+SKILL0132,STU0020,C++,Beginner,42,2026-01-11,,False,2,2.3,HackerRank
+SKILL0133,STU0020,Leadership,Expert,100,2025-12-30,,False,1,1.5,HackerRank
+SKILL0134,STU0020,Spring Boot,Beginner,40,2025-12-30,https://certificates.com/134,True,4,3.7,TestDome
+SKILL0135,STU0021,Leadership,Beginner,45,2025-09-27,,True,2,0.8,Pluralsight
+SKILL0136,STU0021,React,Expert,90,2025-09-09,,False,1,2.6,Pluralsight
+SKILL0137,STU0021,Spring Boot,Intermediate,68,2025-09-03,,True,4,1.6,LinkedIn Skill
+SKILL0138,STU0021,AWS,Intermediate,73,2025-10-18,,True,5,1.6,Pluralsight
+SKILL0139,STU0021,Data Structures,Beginner,46,2026-01-12,https://certificates.com/139,True,1,1.2,HackerRank
+SKILL0140,STU0021,Communication,Advanced,86,2025-09-01,,False,5,3.6,Codility
+SKILL0141,STU0022,Data Structures,Advanced,80,2025-09-21,,True,3,2.6,TestDome
+SKILL0142,STU0022,Algorithms,Expert,98,2025-12-21,,True,4,3.3,HackerRank
+SKILL0143,STU0022,JavaScript,Intermediate,75,2025-12-02,,False,2,0.8,TestDome
+SKILL0144,STU0022,Docker,Advanced,83,2025-12-19,https://certificates.com/144,True,3,3.3,Pluralsight
+SKILL0145,STU0023,Data Structures,Beginner,43,2025-09-04,,True,4,4.0,TestDome
+SKILL0146,STU0023,Machine Learning,Advanced,79,2025-12-26,https://certificates.com/146,True,5,1.3,LinkedIn Skill
+SKILL0147,STU0023,JavaScript,Advanced,78,2025-11-20,,True,4,3.6,HackerRank
+SKILL0148,STU0023,Spring Boot,Intermediate,70,2025-12-08,https://certificates.com/148,True,2,3.3,HackerRank
+SKILL0149,STU0023,Django,Intermediate,67,2025-09-13,https://certificates.com/149,False,4,3.2,LinkedIn Skill
+SKILL0150,STU0024,Java,Advanced,89,2025-10-28,,True,4,3.9,LinkedIn Skill
+SKILL0151,STU0024,Django,Intermediate,66,2026-01-17,https://certificates.com/151,True,5,2.3,HackerRank
+SKILL0152,STU0024,Machine Learning,Advanced,90,2025-11-14,,True,1,0.6,Codility
+SKILL0153,STU0024,C++,Intermediate,72,2025-10-11,https://certificates.com/153,True,5,1.2,TestDome
+SKILL0154,STU0024,Kubernetes,Expert,91,2025-11-26,,True,1,3.0,Codility
+SKILL0155,STU0024,Python,Expert,100,2025-12-20,https://certificates.com/155,False,2,2.5,HackerRank
+SKILL0156,STU0024,Problem Solving,Advanced,87,2026-01-08,https://certificates.com/156,True,1,0.7,Pluralsight
+SKILL0157,STU0025,C++,Intermediate,73,2025-12-07,,True,5,0.9,TestDome
+SKILL0158,STU0025,Data Structures,Expert,97,2025-09-01,https://certificates.com/158,False,2,2.6,LinkedIn Skill
+SKILL0159,STU0025,Problem Solving,Intermediate,60,2025-11-05,,True,4,1.5,Pluralsight
+SKILL0160,STU0025,Communication,Beginner,40,2025-11-29,https://certificates.com/160,False,5,3.0,Pluralsight
+SKILL0161,STU0025,Machine Learning,Intermediate,73,2025-10-09,,False,4,1.4,HackerRank
+SKILL0162,STU0025,Python,Advanced,86,2026-01-12,https://certificates.com/162,True,4,1.6,Pluralsight
+SKILL0163,STU0025,Leadership,Beginner,57,2025-09-21,https://certificates.com/163,False,5,1.8,HackerRank
+SKILL0164,STU0025,Docker,Beginner,40,2025-09-04,https://certificates.com/164,False,5,1.5,TestDome
+SKILL0165,STU0026,Python,Intermediate,67,2025-08-02,https://certificates.com/165,True,3,3.1,TestDome
+SKILL0166,STU0026,Data Structures,Advanced,83,2025-12-03,https://certificates.com/166,True,3,2.3,HackerRank
+SKILL0167,STU0026,AWS,Beginner,48,2025-12-11,https://certificates.com/167,True,3,1.8,TestDome
+SKILL0168,STU0026,Docker,Advanced,83,2025-10-05,,False,1,1.9,Codility
+SKILL0169,STU0026,Spring Boot,Intermediate,71,2025-09-28,,True,2,0.9,Pluralsight
+SKILL0170,STU0027,AWS,Beginner,50,2025-11-08,,True,3,3.4,LinkedIn Skill
+SKILL0171,STU0027,Docker,Advanced,77,2025-08-05,https://certificates.com/171,True,2,1.8,TestDome
+SKILL0172,STU0027,Kubernetes,Advanced,85,2025-09-03,https://certificates.com/172,True,2,1.3,Codility
+SKILL0173,STU0027,Django,Intermediate,70,2025-11-19,,True,1,1.8,HackerRank
+SKILL0174,STU0027,Node.js,Intermediate,62,2025-11-18,https://certificates.com/174,True,2,1.0,HackerRank
+SKILL0175,STU0027,Java,Beginner,45,2025-09-03,https://certificates.com/175,True,4,3.5,Pluralsight
+SKILL0176,STU0027,Python,Expert,97,2025-11-18,,True,1,1.4,LinkedIn Skill
+SKILL0177,STU0028,C++,Beginner,60,2025-08-22,https://certificates.com/177,True,5,3.3,TestDome
+SKILL0178,STU0028,AWS,Advanced,88,2025-08-31,https://certificates.com/178,True,2,1.1,LinkedIn Skill
+SKILL0179,STU0028,React,Beginner,60,2025-08-21,,True,5,1.9,HackerRank
+SKILL0180,STU0028,System Design,Beginner,55,2026-01-04,,True,5,3.3,TestDome
+SKILL0181,STU0028,Leadership,Beginner,54,2026-01-13,,True,5,1.4,Codility
+SKILL0182,STU0029,Leadership,Beginner,49,2025-12-09,https://certificates.com/182,True,2,2.2,TestDome
+SKILL0183,STU0029,Communication,Intermediate,75,2025-10-10,,False,5,1.3,Codility
+SKILL0184,STU0029,System Design,Intermediate,71,2025-09-15,,True,5,2.3,TestDome
+SKILL0185,STU0029,AWS,Intermediate,69,2025-08-10,https://certificates.com/185,True,4,1.5,HackerRank
+SKILL0186,STU0029,C++,Expert,98,2025-11-19,,True,3,1.6,HackerRank
+SKILL0187,STU0030,Communication,Expert,90,2025-09-07,https://certificates.com/187,True,5,2.0,Codility
+SKILL0188,STU0030,Algorithms,Intermediate,66,2025-08-02,https://certificates.com/188,True,2,0.8,Pluralsight
+SKILL0189,STU0030,AWS,Advanced,88,2025-12-14,https://certificates.com/189,True,4,2.6,HackerRank
+SKILL0190,STU0030,Node.js,Beginner,46,2025-10-17,https://certificates.com/190,True,3,3.1,HackerRank
+SKILL0191,STU0030,Django,Expert,93,2025-10-18,https://certificates.com/191,True,4,1.2,Codility
+SKILL0192,STU0030,Data Structures,Intermediate,61,2025-07-26,,True,3,1.9,TestDome
+SKILL0193,STU0030,Spring Boot,Intermediate,64,2025-09-22,,True,2,3.4,Pluralsight
+SKILL0194,STU0030,JavaScript,Expert,92,2025-07-22,https://certificates.com/194,True,3,3.2,HackerRank
+SKILL0195,STU0031,SQL,Advanced,84,2025-11-28,https://certificates.com/195,True,1,2.3,Pluralsight
+SKILL0196,STU0031,Algorithms,Beginner,45,2025-09-10,https://certificates.com/196,True,4,2.1,Codility
+SKILL0197,STU0031,C++,Expert,97,2025-12-30,,True,2,3.1,Pluralsight
+SKILL0198,STU0031,Leadership,Advanced,80,2025-08-05,,False,2,1.8,TestDome
+SKILL0199,STU0031,Java,Expert,93,2025-08-09,,True,1,2.8,Pluralsight
+SKILL0200,STU0031,Problem Solving,Advanced,85,2025-08-21,,False,2,2.2,Codility
+SKILL0201,STU0031,Data Structures,Expert,94,2025-09-25,,True,4,1.0,TestDome
+SKILL0202,STU0031,System Design,Expert,91,2025-07-16,https://certificates.com/202,True,4,0.8,TestDome
+SKILL0203,STU0032,Spring Boot,Advanced,77,2025-12-19,,True,5,0.7,Codility
+SKILL0204,STU0032,Algorithms,Beginner,58,2025-09-12,https://certificates.com/204,True,5,3.8,LinkedIn Skill
+SKILL0205,STU0032,Java,Advanced,78,2025-12-29,,True,3,1.9,Pluralsight
+SKILL0206,STU0032,Leadership,Advanced,82,2025-08-03,https://certificates.com/206,True,3,3.6,LinkedIn Skill
+SKILL0207,STU0032,AWS,Intermediate,61,2025-08-10,https://certificates.com/207,False,1,2.6,Codility
+SKILL0208,STU0032,Communication,Intermediate,67,2025-07-31,https://certificates.com/208,False,4,3.6,LinkedIn Skill
+SKILL0209,STU0032,System Design,Beginner,55,2025-12-28,,False,4,2.6,HackerRank
+SKILL0210,STU0032,Node.js,Advanced,76,2025-12-10,https://certificates.com/210,True,3,2.5,TestDome
+SKILL0211,STU0033,Java,Intermediate,75,2025-08-28,,False,4,2.6,HackerRank
+SKILL0212,STU0033,C++,Intermediate,71,2026-01-10,https://certificates.com/212,False,3,3.0,Pluralsight
+SKILL0213,STU0033,Problem Solving,Beginner,46,2025-12-13,,True,3,3.9,TestDome
+SKILL0214,STU0033,Leadership,Advanced,79,2025-11-24,,True,4,0.8,Pluralsight
+SKILL0215,STU0033,AWS,Expert,95,2025-11-26,,False,1,2.7,LinkedIn Skill
+SKILL0216,STU0033,Data Structures,Beginner,58,2025-11-11,https://certificates.com/216,True,5,0.8,LinkedIn Skill
+SKILL0217,STU0033,SQL,Advanced,81,2025-12-24,,False,4,1.8,HackerRank
+SKILL0218,STU0033,Docker,Expert,96,2025-09-21,https://certificates.com/218,False,1,3.4,HackerRank
+SKILL0219,STU0034,System Design,Expert,90,2025-09-21,,False,4,0.7,Pluralsight
+SKILL0220,STU0034,Leadership,Beginner,56,2025-08-13,https://certificates.com/220,True,5,2.9,Pluralsight
+SKILL0221,STU0034,Machine Learning,Expert,99,2025-10-16,https://certificates.com/221,True,1,3.0,Pluralsight
+SKILL0222,STU0034,JavaScript,Advanced,89,2025-12-28,,False,3,3.9,LinkedIn Skill
+SKILL0223,STU0034,Communication,Intermediate,75,2025-09-14,,True,3,2.1,HackerRank
+SKILL0224,STU0034,Java,Intermediate,75,2025-08-11,https://certificates.com/224,False,4,1.0,LinkedIn Skill
+SKILL0225,STU0034,C++,Intermediate,68,2025-09-29,,True,5,2.3,Codility
+SKILL0226,STU0035,C++,Beginner,41,2025-11-16,https://certificates.com/226,True,5,2.8,HackerRank
+SKILL0227,STU0035,JavaScript,Expert,99,2025-08-25,,True,3,1.6,HackerRank
+SKILL0228,STU0035,Java,Beginner,40,2025-12-04,https://certificates.com/228,True,2,1.4,Codility
+SKILL0229,STU0035,React,Expert,97,2025-09-08,https://certificates.com/229,True,1,1.7,Pluralsight
+SKILL0230,STU0035,AWS,Intermediate,72,2025-11-20,,True,3,3.5,Codility
+SKILL0231,STU0036,System Design,Intermediate,71,2025-11-11,https://certificates.com/231,True,5,2.3,TestDome
+SKILL0232,STU0036,SQL,Intermediate,64,2025-11-02,,True,2,2.9,LinkedIn Skill
+SKILL0233,STU0036,Java,Intermediate,69,2025-08-25,https://certificates.com/233,True,5,3.2,TestDome
+SKILL0234,STU0036,Kubernetes,Expert,97,2025-09-22,,True,5,0.7,HackerRank
+SKILL0235,STU0036,Algorithms,Advanced,78,2026-01-12,https://certificates.com/235,True,5,2.5,Pluralsight
+SKILL0236,STU0036,Machine Learning,Beginner,47,2026-01-21,https://certificates.com/236,True,3,2.9,LinkedIn Skill
+SKILL0237,STU0037,Algorithms,Advanced,84,2025-11-21,https://certificates.com/237,True,3,1.2,LinkedIn Skill
+SKILL0238,STU0037,Docker,Intermediate,75,2025-09-18,,True,5,1.0,HackerRank
+SKILL0239,STU0037,Java,Expert,93,2025-10-07,https://certificates.com/239,False,2,3.3,Pluralsight
+SKILL0240,STU0037,Node.js,Advanced,87,2025-08-12,https://certificates.com/240,True,1,1.5,Pluralsight
+SKILL0241,STU0037,C++,Expert,93,2025-09-02,https://certificates.com/241,True,1,3.6,LinkedIn Skill
+SKILL0242,STU0038,Communication,Expert,97,2025-11-21,,True,2,1.2,LinkedIn Skill
+SKILL0243,STU0038,Algorithms,Beginner,48,2025-09-21,https://certificates.com/243,True,1,3.7,HackerRank
+SKILL0244,STU0038,Node.js,Advanced,88,2025-07-24,https://certificates.com/244,False,2,2.9,HackerRank
+SKILL0245,STU0038,Problem Solving,Intermediate,65,2025-10-04,,True,5,1.0,HackerRank
+SKILL0246,STU0038,Java,Intermediate,73,2025-08-03,,True,2,2.6,TestDome
+SKILL0247,STU0039,React,Beginner,48,2025-08-26,,True,3,1.5,Pluralsight
+SKILL0248,STU0039,Python,Beginner,48,2025-11-02,,True,2,1.4,Codility
+SKILL0249,STU0039,Java,Expert,100,2026-01-07,,False,3,1.2,HackerRank
+SKILL0250,STU0039,C++,Intermediate,65,2025-12-23,https://certificates.com/250,True,5,3.7,Pluralsight
+SKILL0251,STU0039,Kubernetes,Beginner,52,2025-12-01,https://certificates.com/251,True,1,2.7,Pluralsight
+SKILL0252,STU0039,Node.js,Expert,94,2025-08-07,,True,3,3.5,Codility
+SKILL0253,STU0039,AWS,Intermediate,70,2026-01-16,,True,4,3.4,TestDome
+SKILL0254,STU0039,Leadership,Intermediate,70,2025-10-14,,True,5,1.5,LinkedIn Skill
+SKILL0255,STU0040,Django,Advanced,76,2026-01-02,https://certificates.com/255,False,4,2.1,HackerRank
+SKILL0256,STU0040,Leadership,Beginner,40,2025-10-15,,True,1,3.3,LinkedIn Skill
+SKILL0257,STU0040,SQL,Advanced,88,2025-12-23,https://certificates.com/257,False,3,2.0,Codility
+SKILL0258,STU0040,System Design,Intermediate,68,2025-08-21,,True,3,1.4,Codility
+SKILL0259,STU0041,Python,Beginner,41,2025-09-15,,True,1,3.2,LinkedIn Skill
+SKILL0260,STU0041,Node.js,Advanced,80,2026-01-22,,True,5,1.5,TestDome
+SKILL0261,STU0041,Docker,Beginner,49,2025-09-06,https://certificates.com/261,True,5,1.0,TestDome
+SKILL0262,STU0041,Java,Expert,91,2025-12-02,https://certificates.com/262,False,5,1.1,Codility
+SKILL0263,STU0041,Django,Expert,91,2025-09-06,,True,2,1.2,HackerRank
+SKILL0264,STU0041,Data Structures,Expert,91,2025-10-16,https://certificates.com/264,True,5,3.0,Pluralsight
+SKILL0265,STU0041,System Design,Expert,90,2025-09-06,,False,5,2.1,Codility
+SKILL0266,STU0042,Kubernetes,Intermediate,68,2025-08-27,,True,2,2.9,Codility
+SKILL0267,STU0042,Python,Advanced,77,2025-09-24,https://certificates.com/267,False,5,3.1,TestDome
+SKILL0268,STU0042,JavaScript,Expert,100,2025-09-29,,False,4,4.0,LinkedIn Skill
+SKILL0269,STU0042,Spring Boot,Advanced,76,2025-09-16,,True,5,1.3,HackerRank
+SKILL0270,STU0042,Django,Intermediate,68,2025-10-07,,True,4,1.7,HackerRank
+SKILL0271,STU0043,Data Structures,Expert,93,2025-12-03,,False,5,3.2,TestDome
+SKILL0272,STU0043,JavaScript,Advanced,89,2025-07-16,,True,3,3.8,HackerRank
+SKILL0273,STU0043,C++,Advanced,79,2025-10-28,,True,5,2.5,Pluralsight
+SKILL0274,STU0043,Kubernetes,Expert,95,2025-08-03,https://certificates.com/274,False,1,2.1,Codility
+SKILL0275,STU0043,Communication,Intermediate,65,2026-01-11,,True,2,1.2,TestDome
+SKILL0276,STU0043,Java,Expert,100,2025-09-13,https://certificates.com/276,True,2,0.8,Codility
+SKILL0277,STU0044,Python,Beginner,55,2025-08-05,https://certificates.com/277,False,5,3.1,LinkedIn Skill
+SKILL0278,STU0044,Data Structures,Expert,99,2025-10-12,https://certificates.com/278,True,5,3.5,HackerRank
+SKILL0279,STU0044,Algorithms,Advanced,75,2025-10-06,,False,1,2.3,HackerRank
+SKILL0280,STU0044,C++,Beginner,41,2025-12-15,,True,4,2.6,LinkedIn Skill
+SKILL0281,STU0044,Django,Beginner,54,2025-09-23,,False,2,2.2,Codility
+SKILL0282,STU0044,SQL,Beginner,42,2025-11-24,,True,5,2.0,Pluralsight
+SKILL0283,STU0044,Kubernetes,Intermediate,61,2025-09-24,https://certificates.com/283,True,4,1.0,Codility
+SKILL0284,STU0044,AWS,Advanced,88,2025-12-06,https://certificates.com/284,False,1,0.7,Codility
+SKILL0285,STU0045,AWS,Intermediate,64,2025-09-28,https://certificates.com/285,True,5,0.9,Pluralsight
+SKILL0286,STU0045,Docker,Beginner,54,2025-08-05,,True,1,2.2,Pluralsight
+SKILL0287,STU0045,Communication,Intermediate,68,2025-12-07,https://certificates.com/287,True,3,1.1,LinkedIn Skill
+SKILL0288,STU0045,Kubernetes,Beginner,40,2025-07-21,https://certificates.com/288,True,3,1.1,Pluralsight
+SKILL0289,STU0045,SQL,Expert,100,2025-10-21,https://certificates.com/289,True,5,2.5,HackerRank
+SKILL0290,STU0045,Python,Intermediate,70,2026-01-12,https://certificates.com/290,False,1,2.5,LinkedIn Skill
+SKILL0291,STU0045,Data Structures,Advanced,83,2025-10-23,https://certificates.com/291,False,2,0.8,HackerRank
+SKILL0292,STU0046,AWS,Advanced,83,2025-10-06,https://certificates.com/292,True,3,3.4,Pluralsight
+SKILL0293,STU0046,Algorithms,Beginner,44,2025-09-16,https://certificates.com/293,False,3,2.5,Codility
+SKILL0294,STU0046,React,Expert,98,2025-08-03,https://certificates.com/294,True,5,3.1,Pluralsight
+SKILL0295,STU0046,Python,Beginner,58,2025-08-22,https://certificates.com/295,False,5,3.0,LinkedIn Skill
+SKILL0296,STU0046,Docker,Expert,100,2025-10-09,,True,3,2.2,TestDome
+SKILL0297,STU0047,Spring Boot,Beginner,48,2025-12-19,,False,2,1.9,Pluralsight
+SKILL0298,STU0047,Algorithms,Expert,99,2025-09-04,https://certificates.com/298,True,4,3.8,HackerRank
+SKILL0299,STU0047,Problem Solving,Beginner,44,2025-12-23,https://certificates.com/299,True,3,2.6,Pluralsight
+SKILL0300,STU0047,Docker,Advanced,76,2025-08-28,https://certificates.com/300,False,5,1.4,HackerRank
+SKILL0301,STU0047,Node.js,Advanced,79,2025-12-06,https://certificates.com/301,False,3,1.1,TestDome
+SKILL0302,STU0048,Algorithms,Intermediate,72,2025-08-29,https://certificates.com/302,True,2,1.5,HackerRank
+SKILL0303,STU0048,C++,Expert,91,2025-09-20,,True,1,1.2,TestDome
+SKILL0304,STU0048,JavaScript,Intermediate,64,2025-09-09,,True,2,2.1,Codility
+SKILL0305,STU0048,Leadership,Expert,96,2025-12-21,https://certificates.com/305,False,4,2.2,LinkedIn Skill
+SKILL0306,STU0048,AWS,Intermediate,70,2025-07-24,https://certificates.com/306,False,2,2.8,TestDome
+SKILL0307,STU0048,Java,Advanced,89,2025-08-25,,False,3,2.3,Pluralsight
+SKILL0308,STU0049,Machine Learning,Intermediate,64,2025-08-19,,True,4,3.7,Codility
+SKILL0309,STU0049,Django,Beginner,50,2025-09-23,,True,5,1.5,Pluralsight
+SKILL0310,STU0049,Java,Expert,92,2025-12-27,https://certificates.com/310,True,5,3.0,TestDome
+SKILL0311,STU0049,Problem Solving,Expert,96,2025-08-19,https://certificates.com/311,True,4,3.5,Pluralsight
+SKILL0312,STU0049,React,Intermediate,69,2025-11-11,,True,1,3.7,HackerRank
+SKILL0313,STU0049,Python,Beginner,51,2025-10-21,,True,4,3.4,LinkedIn Skill
+SKILL0314,STU0049,Communication,Intermediate,66,2025-10-12,https://certificates.com/314,True,5,1.6,LinkedIn Skill
+SKILL0315,STU0049,SQL,Beginner,54,2025-10-19,https://certificates.com/315,True,3,1.6,HackerRank
+SKILL0316,STU0050,Django,Intermediate,66,2025-10-07,https://certificates.com/316,True,1,1.3,HackerRank
+SKILL0317,STU0050,Python,Advanced,80,2025-11-09,,True,5,1.4,HackerRank
+SKILL0318,STU0050,Communication,Intermediate,74,2025-11-02,https://certificates.com/318,True,2,2.6,TestDome
+SKILL0319,STU0050,Java,Expert,95,2025-08-03,https://certificates.com/319,False,2,3.3,Codility
+SKILL0320,STU0050,Machine Learning,Expert,97,2025-09-26,https://certificates.com/320,True,3,2.1,Pluralsight
+SKILL0321,STU0050,Node.js,Intermediate,65,2025-09-05,,True,4,3.1,HackerRank
+SKILL0322,STU0050,C++,Advanced,86,2025-07-22,,True,1,2.9,Pluralsight
+SKILL0323,STU0051,Node.js,Advanced,83,2025-11-25,https://certificates.com/323,True,2,2.7,TestDome
+SKILL0324,STU0051,SQL,Intermediate,68,2025-12-21,,True,2,3.3,Codility
+SKILL0325,STU0051,Spring Boot,Expert,100,2025-12-02,,False,3,3.9,TestDome
+SKILL0326,STU0051,Leadership,Beginner,43,2025-12-08,,True,1,3.6,Codility
+SKILL0327,STU0052,Java,Intermediate,71,2025-11-01,,False,1,1.1,LinkedIn Skill
+SKILL0328,STU0052,Kubernetes,Intermediate,65,2025-12-31,,True,1,0.7,LinkedIn Skill
+SKILL0329,STU0052,Node.js,Advanced,75,2025-09-15,https://certificates.com/329,True,1,0.5,Pluralsight
+SKILL0330,STU0052,Python,Expert,93,2025-12-16,,True,1,0.5,LinkedIn Skill
+SKILL0331,STU0052,JavaScript,Advanced,77,2025-11-05,https://certificates.com/331,True,5,2.7,LinkedIn Skill
+SKILL0332,STU0052,System Design,Advanced,78,2025-07-29,https://certificates.com/332,True,3,3.2,LinkedIn Skill
+SKILL0333,STU0053,Communication,Beginner,58,2026-01-07,,True,1,1.8,HackerRank
+SKILL0334,STU0053,SQL,Beginner,42,2026-01-02,https://certificates.com/334,True,4,2.8,HackerRank
+SKILL0335,STU0053,Node.js,Intermediate,68,2025-10-17,https://certificates.com/335,True,3,2.6,HackerRank
+SKILL0336,STU0053,Algorithms,Expert,93,2025-10-21,,True,4,0.7,HackerRank
+SKILL0337,STU0053,Kubernetes,Expert,90,2025-10-17,,True,1,3.6,TestDome
+SKILL0338,STU0053,React,Advanced,86,2025-11-13,https://certificates.com/338,False,1,2.3,Pluralsight
+SKILL0339,STU0054,AWS,Advanced,84,2025-08-13,,True,2,3.4,Pluralsight
+SKILL0340,STU0054,System Design,Intermediate,75,2025-11-10,,True,1,2.6,Pluralsight
+SKILL0341,STU0054,JavaScript,Intermediate,66,2025-08-08,https://certificates.com/341,True,2,0.6,LinkedIn Skill
+SKILL0342,STU0054,Spring Boot,Expert,96,2025-08-07,https://certificates.com/342,True,3,0.7,Pluralsight
+SKILL0343,STU0055,Django,Expert,97,2025-10-02,,False,2,3.4,Pluralsight
+SKILL0344,STU0055,AWS,Beginner,45,2025-08-30,,False,1,1.0,LinkedIn Skill
+SKILL0345,STU0055,Spring Boot,Advanced,80,2025-11-12,,False,3,1.5,HackerRank
+SKILL0346,STU0055,Node.js,Beginner,48,2025-08-12,,True,3,0.9,HackerRank
+SKILL0347,STU0055,SQL,Intermediate,67,2026-01-03,https://certificates.com/347,False,5,3.1,Pluralsight
+SKILL0348,STU0055,Machine Learning,Advanced,84,2025-08-07,https://certificates.com/348,True,5,3.7,LinkedIn Skill
+SKILL0349,STU0055,Java,Expert,99,2025-10-01,,True,3,0.5,HackerRank
+SKILL0350,STU0056,Kubernetes,Intermediate,67,2025-09-12,,True,2,3.5,LinkedIn Skill
+SKILL0351,STU0056,Algorithms,Beginner,54,2025-08-03,,False,3,2.4,Pluralsight
+SKILL0352,STU0056,Django,Intermediate,61,2025-12-06,,True,4,2.8,HackerRank
+SKILL0353,STU0056,AWS,Beginner,47,2025-09-24,https://certificates.com/353,True,1,1.1,HackerRank
+SKILL0354,STU0056,Python,Beginner,52,2025-10-22,https://certificates.com/354,True,3,0.7,LinkedIn Skill
+SKILL0355,STU0056,Communication,Expert,93,2025-09-14,,True,4,2.0,Pluralsight
+SKILL0356,STU0057,SQL,Advanced,81,2025-12-01,,False,3,3.3,Pluralsight
+SKILL0357,STU0057,React,Beginner,55,2026-01-15,https://certificates.com/357,True,5,3.9,LinkedIn Skill
+SKILL0358,STU0057,Kubernetes,Advanced,76,2025-08-07,,True,2,2.4,Codility
+SKILL0359,STU0057,Node.js,Beginner,53,2025-12-23,,True,5,1.8,Codility
+SKILL0360,STU0057,Data Structures,Beginner,48,2025-08-30,https://certificates.com/360,True,3,2.6,Codility
+SKILL0361,STU0057,Spring Boot,Intermediate,75,2025-10-05,https://certificates.com/361,True,1,1.7,HackerRank
+SKILL0362,STU0057,Algorithms,Advanced,87,2026-01-03,,True,1,1.1,TestDome
+SKILL0363,STU0057,Java,Intermediate,60,2025-12-09,,False,5,1.1,Codility
+SKILL0364,STU0058,Problem Solving,Advanced,85,2025-11-14,,True,5,1.7,TestDome
+SKILL0365,STU0058,JavaScript,Expert,94,2025-09-21,,True,5,3.3,Codility
+SKILL0366,STU0058,Node.js,Intermediate,64,2025-10-02,https://certificates.com/366,True,1,3.0,HackerRank
+SKILL0367,STU0058,Machine Learning,Intermediate,66,2025-11-29,https://certificates.com/367,True,2,3.0,Pluralsight
+SKILL0368,STU0058,System Design,Advanced,76,2025-09-14,,True,4,0.7,Codility
+SKILL0369,STU0059,Spring Boot,Intermediate,70,2025-11-12,,True,2,0.7,TestDome
+SKILL0370,STU0059,Node.js,Expert,100,2026-01-14,,True,4,2.1,Pluralsight
+SKILL0371,STU0059,Kubernetes,Expert,94,2025-09-06,,False,4,1.6,TestDome
+SKILL0372,STU0059,SQL,Expert,100,2025-12-07,https://certificates.com/372,True,4,0.7,Codility
+SKILL0373,STU0059,React,Advanced,85,2025-08-13,,True,3,1.5,Codility
+SKILL0374,STU0060,System Design,Intermediate,61,2025-10-28,,True,4,3.3,Codility
+SKILL0375,STU0060,Algorithms,Intermediate,65,2025-12-01,,True,5,3.5,Codility
+SKILL0376,STU0060,Python,Beginner,50,2025-09-19,,True,4,3.8,Codility
+SKILL0377,STU0060,Machine Learning,Expert,96,2025-11-21,https://certificates.com/377,True,2,1.7,Pluralsight
+SKILL0378,STU0060,AWS,Expert,100,2025-09-04,https://certificates.com/378,True,5,0.7,Codility
+SKILL0379,STU0061,Kubernetes,Beginner,40,2026-01-19,,True,2,1.2,LinkedIn Skill
+SKILL0380,STU0061,Spring Boot,Expert,92,2025-12-21,https://certificates.com/380,True,4,2.6,LinkedIn Skill
+SKILL0381,STU0061,Docker,Expert,92,2025-08-26,,False,2,2.9,Pluralsight
+SKILL0382,STU0061,Leadership,Advanced,82,2026-01-10,https://certificates.com/382,True,5,0.6,LinkedIn Skill
+SKILL0383,STU0061,Java,Expert,96,2025-10-25,,True,5,3.5,TestDome
+SKILL0384,STU0061,Node.js,Expert,94,2026-01-21,https://certificates.com/384,True,1,2.4,Pluralsight
+SKILL0385,STU0061,Communication,Intermediate,62,2025-09-06,,False,2,2.0,HackerRank
+SKILL0386,STU0062,Kubernetes,Intermediate,64,2025-08-03,,True,1,2.3,LinkedIn Skill
+SKILL0387,STU0062,Node.js,Intermediate,66,2025-12-02,https://certificates.com/387,False,5,3.3,LinkedIn Skill
+SKILL0388,STU0062,Spring Boot,Expert,92,2025-09-11,https://certificates.com/388,True,1,2.5,Codility
+SKILL0389,STU0062,JavaScript,Expert,90,2025-07-31,https://certificates.com/389,False,2,1.9,Pluralsight
+SKILL0390,STU0063,Machine Learning,Expert,94,2025-08-07,,True,1,3.5,TestDome
+SKILL0391,STU0063,Java,Intermediate,66,2025-07-29,https://certificates.com/391,True,4,1.3,HackerRank
+SKILL0392,STU0063,SQL,Expert,96,2025-10-13,https://certificates.com/392,True,4,0.6,Codility
+SKILL0393,STU0063,Django,Expert,94,2025-07-29,https://certificates.com/393,False,4,3.1,Pluralsight
+SKILL0394,STU0063,Docker,Advanced,81,2025-09-09,https://certificates.com/394,True,4,1.1,Pluralsight
+SKILL0395,STU0063,Communication,Expert,95,2025-12-31,,False,1,1.4,Codility
+SKILL0396,STU0063,Kubernetes,Advanced,79,2025-07-24,,True,2,1.9,HackerRank
+SKILL0397,STU0064,Python,Intermediate,73,2025-08-22,,True,4,1.8,TestDome
+SKILL0398,STU0064,JavaScript,Expert,93,2025-11-05,,True,2,1.2,LinkedIn Skill
+SKILL0399,STU0064,React,Intermediate,61,2025-08-24,https://certificates.com/399,True,2,1.3,Codility
+SKILL0400,STU0064,Docker,Expert,92,2025-12-22,https://certificates.com/400,True,5,3.2,LinkedIn Skill
+SKILL0401,STU0064,Machine Learning,Beginner,48,2025-12-11,,True,1,1.0,TestDome
+SKILL0402,STU0065,Problem Solving,Expert,96,2025-09-23,https://certificates.com/402,True,3,3.7,Pluralsight
+SKILL0403,STU0065,Leadership,Intermediate,69,2026-01-09,,True,2,2.4,HackerRank
+SKILL0404,STU0065,Node.js,Expert,97,2025-11-30,https://certificates.com/404,True,4,1.5,TestDome
+SKILL0405,STU0065,Python,Beginner,40,2025-11-10,,True,5,3.8,Pluralsight
+SKILL0406,STU0066,Python,Expert,99,2025-07-19,https://certificates.com/406,False,5,2.9,Codility
+SKILL0407,STU0066,Machine Learning,Beginner,56,2025-09-09,https://certificates.com/407,False,3,2.9,HackerRank
+SKILL0408,STU0066,Spring Boot,Expert,98,2025-10-31,,True,4,3.0,LinkedIn Skill
+SKILL0409,STU0066,Leadership,Intermediate,62,2025-10-22,,True,1,3.3,Pluralsight
+SKILL0410,STU0066,System Design,Intermediate,72,2026-01-18,,False,2,3.1,HackerRank
+SKILL0411,STU0066,Docker,Advanced,76,2025-11-25,,True,4,2.5,TestDome
+SKILL0412,STU0067,React,Beginner,44,2025-10-01,,True,1,2.4,Codility
+SKILL0413,STU0067,Kubernetes,Beginner,59,2025-11-05,,True,4,3.2,LinkedIn Skill
+SKILL0414,STU0067,JavaScript,Advanced,79,2025-08-26,,True,2,3.3,Codility
+SKILL0415,STU0067,Problem Solving,Advanced,83,2025-08-06,https://certificates.com/415,True,5,1.1,Pluralsight
+SKILL0416,STU0067,Machine Learning,Beginner,54,2025-09-20,https://certificates.com/416,False,1,0.8,TestDome
+SKILL0417,STU0068,Node.js,Expert,90,2025-09-02,https://certificates.com/417,True,3,1.3,TestDome
+SKILL0418,STU0068,Java,Advanced,79,2025-08-18,,True,3,1.4,Pluralsight
+SKILL0419,STU0068,C++,Advanced,87,2025-08-01,,True,3,1.7,Codility
+SKILL0420,STU0068,SQL,Advanced,79,2025-10-19,,True,5,0.6,Codility
+SKILL0421,STU0069,Java,Beginner,43,2025-10-20,https://certificates.com/421,True,4,0.5,Codility
+SKILL0422,STU0069,Django,Advanced,80,2025-11-11,https://certificates.com/422,True,3,3.6,LinkedIn Skill
+SKILL0423,STU0069,System Design,Beginner,43,2025-10-08,,True,4,0.8,HackerRank
+SKILL0424,STU0069,Algorithms,Expert,90,2025-11-28,https://certificates.com/424,True,2,3.2,LinkedIn Skill
+SKILL0425,STU0069,Leadership,Advanced,76,2025-08-04,https://certificates.com/425,True,3,1.9,LinkedIn Skill
+SKILL0426,STU0069,Kubernetes,Intermediate,64,2026-01-19,https://certificates.com/426,True,2,3.2,LinkedIn Skill
+SKILL0427,STU0069,Machine Learning,Expert,90,2025-11-26,,False,1,3.4,LinkedIn Skill
+SKILL0428,STU0070,Python,Intermediate,65,2025-07-18,,False,1,2.7,HackerRank
+SKILL0429,STU0070,SQL,Advanced,85,2025-12-13,,True,3,2.8,Codility
+SKILL0430,STU0070,Communication,Advanced,88,2025-11-21,https://certificates.com/430,True,5,1.8,Codility
+SKILL0431,STU0070,Leadership,Intermediate,62,2025-08-13,,True,3,2.0,Pluralsight
+SKILL0432,STU0070,Java,Expert,92,2025-11-08,,False,5,0.9,Pluralsight
+SKILL0433,STU0070,React,Advanced,83,2026-01-05,https://certificates.com/433,True,2,2.9,Pluralsight
+SKILL0434,STU0071,Problem Solving,Expert,100,2025-10-20,https://certificates.com/434,True,5,2.7,TestDome
+SKILL0435,STU0071,Communication,Intermediate,62,2026-01-02,https://certificates.com/435,False,4,3.8,Codility
+SKILL0436,STU0071,Django,Beginner,43,2025-11-27,https://certificates.com/436,True,3,1.9,LinkedIn Skill
+SKILL0437,STU0071,Leadership,Intermediate,60,2025-09-18,https://certificates.com/437,True,5,1.3,TestDome
+SKILL0438,STU0071,Node.js,Expert,98,2025-09-02,,True,3,1.1,HackerRank
+SKILL0439,STU0072,JavaScript,Expert,90,2025-10-19,,True,3,2.4,HackerRank
+SKILL0440,STU0072,Kubernetes,Expert,95,2025-11-11,https://certificates.com/440,False,4,3.6,TestDome
+SKILL0441,STU0072,Django,Intermediate,71,2026-01-17,https://certificates.com/441,True,5,3.8,Pluralsight
+SKILL0442,STU0072,Java,Beginner,53,2025-09-16,,True,2,2.1,Pluralsight
+SKILL0443,STU0072,AWS,Expert,93,2025-12-25,https://certificates.com/443,True,2,1.4,LinkedIn Skill
+SKILL0444,STU0073,Spring Boot,Beginner,41,2025-11-17,https://certificates.com/444,True,3,3.6,Codility
+SKILL0445,STU0073,Leadership,Advanced,76,2026-01-03,https://certificates.com/445,True,5,3.8,LinkedIn Skill
+SKILL0446,STU0073,Machine Learning,Expert,99,2025-11-22,,True,2,3.4,HackerRank
+SKILL0447,STU0073,C++,Advanced,89,2025-09-21,https://certificates.com/447,False,5,3.6,TestDome
+SKILL0448,STU0073,Django,Expert,92,2026-01-04,,False,1,3.6,HackerRank
+SKILL0449,STU0074,System Design,Beginner,42,2025-11-27,,True,4,2.1,Pluralsight
+SKILL0450,STU0074,Docker,Intermediate,63,2025-08-19,,False,3,2.8,Pluralsight
+SKILL0451,STU0074,Python,Expert,99,2025-12-16,https://certificates.com/451,False,3,2.0,HackerRank
+SKILL0452,STU0074,AWS,Advanced,82,2026-01-20,https://certificates.com/452,True,5,0.9,Codility
+SKILL0453,STU0074,Leadership,Intermediate,69,2025-10-31,https://certificates.com/453,True,4,2.0,Pluralsight
+SKILL0454,STU0074,Communication,Beginner,57,2025-07-30,,False,1,3.3,Codility
+SKILL0455,STU0074,Node.js,Advanced,89,2025-11-23,https://certificates.com/455,True,5,1.7,Pluralsight
+SKILL0456,STU0075,Spring Boot,Beginner,56,2025-10-28,https://certificates.com/456,True,3,3.0,LinkedIn Skill
+SKILL0457,STU0075,AWS,Intermediate,75,2025-10-13,,True,3,2.9,HackerRank
+SKILL0458,STU0075,Machine Learning,Expert,97,2025-09-12,https://certificates.com/458,True,4,3.9,Pluralsight
+SKILL0459,STU0075,Leadership,Advanced,90,2026-01-06,https://certificates.com/459,False,1,3.2,LinkedIn Skill
+SKILL0460,STU0075,SQL,Expert,95,2025-07-31,https://certificates.com/460,True,3,0.6,Codility
+SKILL0461,STU0075,C++,Beginner,47,2025-11-02,,False,3,0.9,Codility
+SKILL0462,STU0075,Kubernetes,Expert,96,2025-07-17,https://certificates.com/462,True,3,2.5,LinkedIn Skill
+SKILL0463,STU0076,Leadership,Intermediate,71,2025-08-28,https://certificates.com/463,True,3,2.1,Codility
+SKILL0464,STU0076,Machine Learning,Intermediate,66,2025-10-15,https://certificates.com/464,True,4,0.9,LinkedIn Skill
+SKILL0465,STU0076,C++,Advanced,84,2025-08-23,https://certificates.com/465,True,3,2.2,TestDome
+SKILL0466,STU0076,JavaScript,Advanced,85,2025-11-08,https://certificates.com/466,True,2,3.9,Codility
+SKILL0467,STU0076,Kubernetes,Advanced,88,2025-10-21,,True,3,1.5,HackerRank
+SKILL0468,STU0076,Data Structures,Expert,98,2026-01-04,https://certificates.com/468,True,1,4.0,Codility
+SKILL0469,STU0077,Algorithms,Beginner,43,2025-08-02,,True,2,3.5,HackerRank
+SKILL0470,STU0077,Problem Solving,Intermediate,72,2025-12-10,https://certificates.com/470,True,2,0.8,Codility
+SKILL0471,STU0077,Java,Intermediate,66,2025-08-27,https://certificates.com/471,True,4,3.3,HackerRank
+SKILL0472,STU0077,React,Advanced,78,2025-09-26,https://certificates.com/472,True,2,3.9,TestDome
+SKILL0473,STU0078,Problem Solving,Advanced,78,2025-10-08,,False,5,3.7,TestDome
+SKILL0474,STU0078,Django,Beginner,44,2025-08-01,,True,5,2.3,TestDome
+SKILL0475,STU0078,Spring Boot,Intermediate,65,2025-08-28,https://certificates.com/475,False,3,3.7,Pluralsight
+SKILL0476,STU0078,C++,Advanced,78,2025-07-28,https://certificates.com/476,True,2,1.5,LinkedIn Skill
+SKILL0477,STU0079,AWS,Advanced,75,2025-12-28,,True,1,3.8,HackerRank
+SKILL0478,STU0079,Docker,Advanced,75,2025-09-03,https://certificates.com/478,True,1,0.5,TestDome
+SKILL0479,STU0079,Communication,Intermediate,67,2026-01-01,,True,4,2.0,Codility
+SKILL0480,STU0079,System Design,Beginner,48,2025-07-22,,False,1,3.6,HackerRank
+SKILL0481,STU0079,Spring Boot,Advanced,87,2025-07-30,https://certificates.com/481,True,4,1.5,LinkedIn Skill
+SKILL0482,STU0079,Data Structures,Intermediate,65,2025-12-26,https://certificates.com/482,True,3,0.7,HackerRank
+SKILL0483,STU0079,Problem Solving,Beginner,48,2025-12-08,,True,5,2.3,HackerRank
+SKILL0484,STU0080,Docker,Expert,97,2025-09-05,,True,5,1.3,Codility
+SKILL0485,STU0080,React,Intermediate,61,2025-09-15,,True,1,1.4,HackerRank
+SKILL0486,STU0080,Django,Beginner,50,2025-09-07,,True,1,2.1,LinkedIn Skill
+SKILL0487,STU0080,Leadership,Advanced,86,2025-12-16,,False,5,2.3,Pluralsight
+SKILL0488,STU0080,Python,Beginner,48,2025-09-29,https://certificates.com/488,True,4,3.7,Codility
+SKILL0489,STU0081,Kubernetes,Intermediate,64,2025-08-29,,True,1,1.4,HackerRank
+SKILL0490,STU0081,Problem Solving,Expert,95,2025-08-14,,True,2,0.9,LinkedIn Skill
+SKILL0491,STU0081,Leadership,Intermediate,62,2026-01-15,,False,1,3.6,Codility
+SKILL0492,STU0081,Algorithms,Beginner,47,2025-07-27,,False,5,2.5,Codility
+SKILL0493,STU0082,Data Structures,Intermediate,60,2026-01-14,,False,5,1.9,HackerRank
+SKILL0494,STU0082,Spring Boot,Intermediate,60,2025-08-28,https://certificates.com/494,True,2,2.4,LinkedIn Skill
+SKILL0495,STU0082,AWS,Expert,90,2025-07-27,https://certificates.com/495,False,5,3.1,Codility
+SKILL0496,STU0082,Java,Advanced,78,2025-12-27,,False,2,3.9,Codility
+SKILL0497,STU0082,JavaScript,Advanced,86,2025-11-16,https://certificates.com/497,True,5,0.9,LinkedIn Skill
+SKILL0498,STU0082,Leadership,Intermediate,62,2025-12-09,,True,3,0.9,LinkedIn Skill
+SKILL0499,STU0082,SQL,Expert,90,2025-08-28,,True,5,4.0,Pluralsight
+SKILL0500,STU0083,React,Advanced,84,2026-01-20,https://certificates.com/500,True,5,1.6,HackerRank
+SKILL0501,STU0083,JavaScript,Intermediate,75,2025-12-20,,True,5,2.8,LinkedIn Skill
+SKILL0502,STU0083,Docker,Intermediate,73,2026-01-13,https://certificates.com/502,False,5,1.6,Pluralsight
+SKILL0503,STU0083,Python,Beginner,44,2025-08-14,https://certificates.com/503,False,1,2.3,LinkedIn Skill
+SKILL0504,STU0084,Data Structures,Intermediate,66,2025-10-18,,False,5,1.8,Codility
+SKILL0505,STU0084,Problem Solving,Expert,93,2025-11-15,https://certificates.com/505,True,3,2.3,LinkedIn Skill
+SKILL0506,STU0084,C++,Beginner,57,2025-10-20,,True,4,2.6,Pluralsight
+SKILL0507,STU0084,JavaScript,Expert,94,2025-11-01,,True,2,3.3,Codility
+SKILL0508,STU0085,System Design,Intermediate,65,2025-10-21,https://certificates.com/508,True,1,2.4,Codility
+SKILL0509,STU0085,Communication,Beginner,46,2025-12-04,,False,4,3.9,TestDome
+SKILL0510,STU0085,Algorithms,Advanced,89,2025-10-24,https://certificates.com/510,True,4,2.5,LinkedIn Skill
+SKILL0511,STU0085,Node.js,Beginner,45,2025-10-20,https://certificates.com/511,True,2,3.8,HackerRank
+SKILL0512,STU0085,Django,Advanced,78,2025-08-27,,True,5,2.4,Codility
+SKILL0513,STU0085,AWS,Intermediate,75,2025-12-27,,True,5,3.8,HackerRank
+SKILL0514,STU0086,JavaScript,Expert,98,2026-01-04,https://certificates.com/514,True,2,3.3,HackerRank
+SKILL0515,STU0086,AWS,Intermediate,62,2026-01-15,https://certificates.com/515,True,1,3.7,Codility
+SKILL0516,STU0086,Kubernetes,Beginner,58,2025-09-02,https://certificates.com/516,True,1,3.6,LinkedIn Skill
+SKILL0517,STU0086,Algorithms,Intermediate,67,2026-01-09,,True,4,2.5,TestDome
+SKILL0518,STU0087,Java,Advanced,85,2025-12-30,,True,2,2.4,TestDome
+SKILL0519,STU0087,C++,Advanced,81,2025-11-08,https://certificates.com/519,True,1,1.0,LinkedIn Skill
+SKILL0520,STU0087,AWS,Expert,91,2025-11-03,https://certificates.com/520,True,5,2.4,Pluralsight
+SKILL0521,STU0087,Algorithms,Expert,99,2025-12-14,https://certificates.com/521,False,4,2.2,HackerRank
+SKILL0522,STU0087,Node.js,Beginner,48,2025-12-25,https://certificates.com/522,False,3,1.0,LinkedIn Skill
+SKILL0523,STU0087,Problem Solving,Expert,99,2025-08-27,https://certificates.com/523,False,3,1.4,Pluralsight
+SKILL0524,STU0087,JavaScript,Beginner,50,2025-12-20,https://certificates.com/524,True,5,3.2,Codility
+SKILL0525,STU0088,Machine Learning,Advanced,85,2025-12-22,,True,5,1.4,TestDome
+SKILL0526,STU0088,Leadership,Beginner,45,2025-12-13,,False,1,1.2,LinkedIn Skill
+SKILL0527,STU0088,Django,Beginner,47,2025-08-26,https://certificates.com/527,True,3,3.5,TestDome
+SKILL0528,STU0088,Docker,Advanced,79,2025-08-08,https://certificates.com/528,True,1,2.8,Codility
+SKILL0529,STU0088,System Design,Intermediate,70,2025-08-29,,False,4,3.4,TestDome
+SKILL0530,STU0089,SQL,Expert,99,2026-01-19,,True,3,1.0,Pluralsight
+SKILL0531,STU0089,System Design,Beginner,48,2025-10-09,,False,1,2.7,HackerRank
+SKILL0532,STU0089,Node.js,Expert,92,2025-08-22,,True,2,3.2,Codility
+SKILL0533,STU0089,Kubernetes,Expert,99,2025-09-21,,True,4,1.2,LinkedIn Skill
+SKILL0534,STU0089,Java,Beginner,58,2025-09-11,,True,3,2.9,Codility
+SKILL0535,STU0089,Leadership,Expert,98,2025-09-26,https://certificates.com/535,True,2,2.1,HackerRank
+SKILL0536,STU0089,React,Intermediate,75,2025-07-28,https://certificates.com/536,False,2,1.0,TestDome
+SKILL0537,STU0090,Data Structures,Expert,92,2025-12-09,https://certificates.com/537,True,1,0.9,TestDome
+SKILL0538,STU0090,Problem Solving,Intermediate,60,2025-07-19,,False,1,4.0,TestDome
+SKILL0539,STU0090,JavaScript,Expert,96,2025-08-29,https://certificates.com/539,True,2,2.6,Pluralsight
+SKILL0540,STU0090,SQL,Beginner,51,2026-01-04,https://certificates.com/540,True,2,0.8,Codility
+SKILL0541,STU0090,System Design,Expert,97,2025-12-13,,True,1,3.9,Codility
+SKILL0542,STU0090,Algorithms,Intermediate,69,2025-08-02,,True,2,3.3,HackerRank
+SKILL0543,STU0090,Java,Expert,100,2025-10-14,,True,3,3.5,LinkedIn Skill
+SKILL0544,STU0090,Docker,Intermediate,72,2025-10-25,,True,4,2.8,Pluralsight
+SKILL0545,STU0091,Data Structures,Expert,90,2025-10-20,,True,5,1.4,Pluralsight
+SKILL0546,STU0091,Java,Intermediate,71,2025-12-21,https://certificates.com/546,True,1,2.2,Pluralsight
+SKILL0547,STU0091,React,Beginner,48,2025-08-28,https://certificates.com/547,True,4,3.2,Codility
+SKILL0548,STU0091,Machine Learning,Expert,91,2025-08-10,https://certificates.com/548,True,4,1.9,Codility
+SKILL0549,STU0091,System Design,Intermediate,60,2025-10-16,,True,2,3.5,TestDome
+SKILL0550,STU0092,Algorithms,Advanced,81,2025-12-04,,True,1,1.7,LinkedIn Skill
+SKILL0551,STU0092,Spring Boot,Expert,99,2025-08-20,,True,3,2.5,Pluralsight
+SKILL0552,STU0092,React,Expert,95,2026-01-11,https://certificates.com/552,True,2,3.4,HackerRank
+SKILL0553,STU0092,Kubernetes,Intermediate,69,2025-11-07,,True,4,2.7,Pluralsight
+SKILL0554,STU0092,Python,Expert,97,2025-09-16,,False,2,2.5,LinkedIn Skill
+SKILL0555,STU0092,Machine Learning,Expert,95,2025-07-26,https://certificates.com/555,True,5,2.4,Codility
+SKILL0556,STU0092,Java,Intermediate,62,2025-11-11,https://certificates.com/556,True,1,2.7,HackerRank
+SKILL0557,STU0092,AWS,Intermediate,61,2025-08-30,https://certificates.com/557,False,3,1.5,HackerRank
+SKILL0558,STU0093,Algorithms,Advanced,75,2025-10-25,https://certificates.com/558,True,3,3.8,LinkedIn Skill
+SKILL0559,STU0093,JavaScript,Advanced,90,2025-10-08,https://certificates.com/559,True,1,3.0,Pluralsight
+SKILL0560,STU0093,Python,Beginner,44,2025-12-25,https://certificates.com/560,True,1,3.4,LinkedIn Skill
+SKILL0561,STU0093,React,Advanced,81,2025-08-15,https://certificates.com/561,False,2,3.2,HackerRank
+SKILL0562,STU0093,Docker,Expert,94,2025-08-26,https://certificates.com/562,True,3,2.2,HackerRank
+SKILL0563,STU0093,C++,Beginner,45,2025-10-31,https://certificates.com/563,True,2,2.6,LinkedIn Skill
+SKILL0564,STU0094,SQL,Expert,90,2025-10-01,https://certificates.com/564,True,4,1.2,TestDome
+SKILL0565,STU0094,Spring Boot,Intermediate,74,2025-10-26,,False,2,1.8,LinkedIn Skill
+SKILL0566,STU0094,Java,Beginner,52,2025-11-18,https://certificates.com/566,True,2,2.1,Pluralsight
+SKILL0567,STU0094,Kubernetes,Intermediate,75,2025-08-04,,False,4,1.8,LinkedIn Skill
+SKILL0568,STU0094,JavaScript,Expert,92,2025-11-27,,True,1,0.6,HackerRank
+SKILL0569,STU0094,Node.js,Advanced,80,2025-12-05,https://certificates.com/569,True,2,3.1,Codility
+SKILL0570,STU0095,Java,Advanced,78,2025-10-11,,False,4,1.2,Pluralsight
+SKILL0571,STU0095,Python,Advanced,83,2025-12-07,https://certificates.com/571,True,4,3.4,Codility
+SKILL0572,STU0095,C++,Beginner,52,2025-07-23,,True,1,2.3,TestDome
+SKILL0573,STU0095,Leadership,Expert,100,2025-10-05,https://certificates.com/573,False,5,0.9,LinkedIn Skill
+SKILL0574,STU0095,System Design,Expert,91,2025-10-20,,True,4,1.1,Codility
+SKILL0575,STU0095,React,Expert,97,2025-08-22,,False,3,1.7,Pluralsight
+SKILL0576,STU0096,SQL,Beginner,46,2025-12-10,https://certificates.com/576,True,1,2.3,LinkedIn Skill
+SKILL0577,STU0096,Algorithms,Beginner,52,2025-07-31,,True,2,2.1,Codility
+SKILL0578,STU0096,Django,Intermediate,61,2025-12-01,,True,3,1.9,Pluralsight
+SKILL0579,STU0096,Spring Boot,Intermediate,68,2025-08-07,https://certificates.com/579,True,5,4.0,Codility
+SKILL0580,STU0096,Kubernetes,Intermediate,73,2025-09-08,https://certificates.com/580,True,4,1.1,Pluralsight
+SKILL0581,STU0096,Data Structures,Expert,98,2026-01-03,,True,4,1.4,Codility
+SKILL0582,STU0096,Python,Expert,96,2025-08-29,https://certificates.com/582,True,1,1.1,TestDome
+SKILL0583,STU0096,Node.js,Advanced,86,2026-01-11,https://certificates.com/583,False,3,0.6,LinkedIn Skill
+SKILL0584,STU0097,Problem Solving,Expert,92,2025-10-18,https://certificates.com/584,True,4,3.0,TestDome
+SKILL0585,STU0097,Java,Beginner,47,2025-11-04,https://certificates.com/585,True,4,2.4,LinkedIn Skill
+SKILL0586,STU0097,SQL,Expert,96,2025-12-29,https://certificates.com/586,False,1,0.6,Pluralsight
+SKILL0587,STU0097,C++,Advanced,80,2026-01-14,https://certificates.com/587,True,4,3.5,HackerRank
+SKILL0588,STU0097,Django,Intermediate,72,2026-01-05,,True,2,1.4,HackerRank
+SKILL0589,STU0097,System Design,Intermediate,66,2025-12-07,https://certificates.com/589,True,4,3.9,Codility
+SKILL0590,STU0097,JavaScript,Advanced,82,2025-08-17,https://certificates.com/590,True,4,0.7,Codility
+SKILL0591,STU0097,React,Intermediate,61,2026-01-17,,False,3,2.3,Codility
+SKILL0592,STU0098,Java,Intermediate,64,2025-10-18,,True,1,3.4,TestDome
+SKILL0593,STU0098,Python,Intermediate,63,2025-10-12,https://certificates.com/593,False,5,3.4,Codility
+SKILL0594,STU0098,Kubernetes,Intermediate,69,2025-11-07,https://certificates.com/594,True,2,3.7,TestDome
+SKILL0595,STU0098,Communication,Expert,97,2025-09-03,https://certificates.com/595,False,1,1.0,HackerRank
+SKILL0596,STU0098,React,Beginner,51,2025-07-23,,False,3,1.7,Codility
+SKILL0597,STU0098,AWS,Intermediate,72,2025-07-22,,False,1,3.3,Pluralsight
+SKILL0598,STU0099,React,Expert,97,2025-10-14,https://certificates.com/598,True,3,3.4,Codility
+SKILL0599,STU0099,Data Structures,Expert,94,2025-08-19,,False,2,1.7,Codility
+SKILL0600,STU0099,Problem Solving,Intermediate,62,2025-08-11,https://certificates.com/600,True,2,1.8,HackerRank
+SKILL0601,STU0099,System Design,Beginner,47,2025-10-19,https://certificates.com/601,False,1,0.5,Pluralsight
+SKILL0602,STU0099,Django,Beginner,47,2025-10-26,https://certificates.com/602,True,4,1.2,LinkedIn Skill
+SKILL0603,STU0099,Kubernetes,Beginner,48,2025-08-28,,True,3,3.9,Pluralsight
+SKILL0604,STU0099,Machine Learning,Intermediate,71,2026-01-13,https://certificates.com/604,True,4,2.2,Pluralsight
+SKILL0605,STU0100,Java,Intermediate,69,2025-09-11,,True,4,3.8,TestDome
+SKILL0606,STU0100,SQL,Expert,91,2025-12-26,https://certificates.com/606,True,4,2.5,HackerRank
+SKILL0607,STU0100,Machine Learning,Intermediate,71,2026-01-09,https://certificates.com/607,True,4,1.1,Codility
+SKILL0608,STU0100,System Design,Intermediate,75,2026-01-14,https://certificates.com/608,False,5,2.2,TestDome
+SKILL0609,STU0100,Problem Solving,Expert,97,2025-08-04,,True,3,1.7,Codility

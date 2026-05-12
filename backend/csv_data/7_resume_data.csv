@@ -1,0 +1,259 @@
+resume_id,student_id,resume_version,upload_date,ats_score,ats_grade,keyword_matches,missing_keywords,format_issues,sections_present,length_pages,file_format,is_latest
+RESSTU0001_01,STU0001,1,2025-09-17,56,Needs Improvement,10,Agile,"No quantifiable achievements, Missing keywords, Grammatical errors","Education, Certifications, Projects, Skills, Achievements, Extracurriculars",2,PDF,False
+RESSTU0001_02,STU0001,2,2025-11-05,94,Excellent,23,Leadership,None,"Extracurriculars, Publications, Certifications, Projects, Achievements, Skills, Experience",2,PDF,False
+RESSTU0001_03,STU0001,3,2025-12-24,46,Needs Improvement,10,,"Grammatical errors, Poor formatting (columns/tables)","Experience, Extracurriculars, Achievements, Projects, Skills, Certifications",3,PDF,True
+RESSTU0002_01,STU0002,1,2025-11-21,50,Needs Improvement,22,"Problem-solving, Scrum",Grammatical errors,"Publications, Projects, Education, Achievements, Experience",2,PDF,False
+RESSTU0002_02,STU0002,2,2025-11-06,70,Good,12,"CI/CD, Microservices, Cloud",None,"Education, Extracurriculars, Certifications, Achievements, Publications, Skills, Projects",3,PDF,False
+RESSTU0002_03,STU0002,3,2025-09-17,68,Needs Improvement,24,"Docker, Problem-solving, Agile",Too long (>2 pages),"Education, Certifications, Publications, Projects, Experience, Skills, Extracurriculars",3,PDF,False
+RESSTU0002_04,STU0002,4,2025-10-29,69,Needs Improvement,20,"Scrum, Cloud","Missing keywords, No quantifiable achievements, Unclear job titles","Extracurriculars, Certifications, Projects, Publications, Experience, Skills",3,PDF,True
+RESSTU0003_01,STU0003,1,2025-11-22,93,Excellent,12,"Cloud, Agile, CI/CD, Scrum",None,"Extracurriculars, Experience, Certifications, Education, Publications, Projects",2,PDF,False
+RESSTU0003_02,STU0003,2,2026-01-10,89,Excellent,11,"Docker, Agile, Problem-solving",None,"Achievements, Publications, Education, Experience, Skills, Extracurriculars, Certifications",1,PDF,False
+RESSTU0003_03,STU0003,3,2025-08-14,90,Excellent,15,"Docker, Leadership",None,"Certifications, Extracurriculars, Publications, Projects, Experience, Education",2,PDF,False
+RESSTU0003_04,STU0003,4,2025-12-23,76,Good,25,"Leadership, Agile, Problem-solving",None,"Education, Certifications, Extracurriculars, Skills, Experience, Publications, Achievements",2,DOCX,True
+RESSTU0004_01,STU0004,1,2025-09-21,56,Needs Improvement,16,Team collaboration,"Non-standard fonts, No quantifiable achievements","Education, Publications, Skills, Extracurriculars, Projects, Experience, Certifications",3,DOCX,True
+RESSTU0005_01,STU0005,1,2025-08-15,50,Needs Improvement,16,"Team collaboration, Agile, Microservices, Cloud","Non-standard fonts, Grammatical errors","Education, Projects, Certifications, Achievements, Skills, Publications, Experience",1,PDF,True
+RESSTU0006_01,STU0006,1,2025-08-13,89,Excellent,8,,None,"Publications, Certifications, Projects, Experience, Skills, Extracurriculars, Education",2,PDF,False
+RESSTU0006_02,STU0006,2,2025-12-25,48,Needs Improvement,14,"Docker, Problem-solving","Too long (>2 pages), No quantifiable achievements","Extracurriculars, Projects, Education, Publications, Achievements, Experience, Skills",1,DOCX,False
+RESSTU0006_03,STU0006,3,2025-09-25,57,Needs Improvement,18,"Leadership, Docker, CI/CD, Problem-solving",Unclear job titles,"Certifications, Publications, Skills, Extracurriculars, Experience, Education",1,PDF,True
+RESSTU0007_01,STU0007,1,2025-12-26,75,Good,16,"Leadership, Scrum",None,"Skills, Experience, Education, Publications, Achievements, Extracurriculars",2,PDF,False
+RESSTU0007_02,STU0007,2,2025-08-06,66,Needs Improvement,25,"Cloud, CI/CD, Leadership, Team collaboration","Poor formatting (columns/tables), Missing keywords, Non-standard fonts","Publications, Achievements, Extracurriculars, Education, Certifications",2,PDF,True
+RESSTU0008_01,STU0008,1,2025-10-01,72,Good,23,"CI/CD, Microservices",None,"Education, Skills, Extracurriculars, Projects, Publications, Experience, Certifications",2,PDF,False
+RESSTU0008_02,STU0008,2,2025-08-13,47,Needs Improvement,22,"Scrum, Leadership, Team collaboration","Poor formatting (columns/tables), Too long (>2 pages), Unclear job titles","Certifications, Achievements, Education, Extracurriculars, Publications, Experience, Projects",2,PDF,True
+RESSTU0009_01,STU0009,1,2026-01-15,79,Good,17,"Agile, Microservices",None,"Projects, Extracurriculars, Education, Experience, Achievements, Publications",1,PDF,False
+RESSTU0009_02,STU0009,2,2025-10-29,67,Needs Improvement,20,"Microservices, Problem-solving, Team collaboration","Too long (>2 pages), Poor formatting (columns/tables), No quantifiable achievements","Achievements, Projects, Education, Experience, Skills, Certifications, Extracurriculars",3,PDF,False
+RESSTU0009_03,STU0009,3,2025-09-20,45,Needs Improvement,24,"Team collaboration, CI/CD, Cloud",Non-standard fonts,"Achievements, Education, Publications, Skills, Extracurriculars",3,DOCX,True
+RESSTU0010_01,STU0010,1,2026-01-01,56,Needs Improvement,12,Problem-solving,Grammatical errors,"Education, Publications, Certifications, Skills, Achievements, Experience, Projects",2,DOCX,False
+RESSTU0010_02,STU0010,2,2025-08-22,86,Excellent,15,Team collaboration,None,"Extracurriculars, Experience, Certifications, Education, Publications, Projects, Achievements",2,PDF,False
+RESSTU0010_03,STU0010,3,2026-01-17,94,Excellent,16,"Leadership, Docker, Team collaboration, CI/CD",None,"Extracurriculars, Projects, Education, Publications, Experience",2,PDF,True
+RESSTU0011_01,STU0011,1,2025-11-22,66,Needs Improvement,18,,"Non-standard fonts, No quantifiable achievements, Poor formatting (columns/tables)","Certifications, Extracurriculars, Projects, Achievements, Experience",1,PDF,False
+RESSTU0011_02,STU0011,2,2025-10-23,89,Excellent,9,"CI/CD, Team collaboration",None,"Education, Extracurriculars, Experience, Certifications, Skills, Achievements, Projects",2,PDF,False
+RESSTU0011_03,STU0011,3,2025-10-13,76,Good,21,"Leadership, Cloud, Scrum, CI/CD",None,"Publications, Extracurriculars, Certifications, Experience, Projects",3,PDF,False
+RESSTU0011_04,STU0011,4,2025-11-13,52,Needs Improvement,17,,No quantifiable achievements,"Experience, Achievements, Skills, Publications, Education, Certifications, Projects",3,PDF,True
+RESSTU0012_01,STU0012,1,2025-12-30,59,Needs Improvement,23,"Scrum, Leadership","Grammatical errors, Non-standard fonts, Too long (>2 pages)","Extracurriculars, Experience, Projects, Achievements, Skills, Publications",3,PDF,False
+RESSTU0012_02,STU0012,2,2025-11-09,66,Needs Improvement,22,Microservices,Missing keywords,"Publications, Extracurriculars, Projects, Certifications, Experience",2,PDF,False
+RESSTU0012_03,STU0012,3,2025-08-19,46,Needs Improvement,16,"Leadership, Cloud, Docker","Poor formatting (columns/tables), Missing keywords, Unclear job titles","Experience, Publications, Education, Skills, Achievements, Projects, Certifications",2,PDF,True
+RESSTU0013_01,STU0013,1,2026-01-26,88,Excellent,14,"CI/CD, Scrum, Agile, Docker",None,"Certifications, Skills, Education, Publications, Achievements",2,PDF,False
+RESSTU0013_02,STU0013,2,2025-08-30,82,Good,25,,None,"Publications, Projects, Education, Experience, Certifications",1,PDF,False
+RESSTU0013_03,STU0013,3,2025-12-10,93,Excellent,15,"Team collaboration, Agile",None,"Achievements, Education, Projects, Certifications, Extracurriculars, Skills, Experience",2,PDF,False
+RESSTU0013_04,STU0013,4,2025-10-04,89,Excellent,23,Microservices,None,"Education, Certifications, Projects, Experience, Achievements, Extracurriculars, Skills",2,PDF,True
+RESSTU0014_01,STU0014,1,2025-09-18,82,Good,9,"CI/CD, Team collaboration, Microservices, Cloud",None,"Experience, Extracurriculars, Projects, Skills, Certifications",1,DOCX,False
+RESSTU0014_02,STU0014,2,2025-12-08,87,Excellent,12,"CI/CD, Scrum, Team collaboration",None,"Certifications, Projects, Extracurriculars, Education, Achievements, Experience",2,DOCX,True
+RESSTU0015_01,STU0015,1,2025-08-23,82,Good,23,"Leadership, Team collaboration, Docker",None,"Experience, Publications, Skills, Achievements, Extracurriculars",2,PDF,False
+RESSTU0015_02,STU0015,2,2026-01-07,62,Needs Improvement,14,"Scrum, Team collaboration, Agile","Unclear job titles, Missing keywords","Achievements, Certifications, Extracurriculars, Experience, Publications",2,DOCX,False
+RESSTU0015_03,STU0015,3,2025-10-15,64,Needs Improvement,17,"Microservices, Docker, Cloud, Leadership","Too long (>2 pages), Unclear job titles, No quantifiable achievements","Extracurriculars, Experience, Achievements, Publications, Skills, Certifications, Education",1,PDF,False
+RESSTU0015_04,STU0015,4,2025-09-25,45,Needs Improvement,20,"Leadership, Docker, CI/CD","Missing keywords, Too long (>2 pages), Poor formatting (columns/tables)","Projects, Certifications, Achievements, Publications, Education, Skills, Experience",3,DOCX,True
+RESSTU0016_01,STU0016,1,2025-09-21,70,Good,16,,None,"Experience, Publications, Extracurriculars, Projects, Certifications, Education",2,PDF,False
+RESSTU0016_02,STU0016,2,2025-10-12,79,Good,8,"Team collaboration, CI/CD, Scrum",None,"Projects, Education, Achievements, Publications, Certifications",3,PDF,False
+RESSTU0016_03,STU0016,3,2025-12-30,92,Excellent,20,"Microservices, Cloud, Agile, Docker",None,"Experience, Extracurriculars, Publications, Achievements, Certifications, Education",1,PDF,True
+RESSTU0017_01,STU0017,1,2025-12-13,73,Good,15,"Agile, Leadership, CI/CD",None,"Education, Certifications, Extracurriculars, Publications, Experience",1,PDF,False
+RESSTU0017_02,STU0017,2,2025-12-06,91,Excellent,18,,None,"Education, Achievements, Experience, Publications, Extracurriculars, Skills",2,PDF,True
+RESSTU0018_01,STU0018,1,2025-09-11,82,Good,23,"Team collaboration, Leadership",None,"Skills, Education, Projects, Certifications, Publications, Extracurriculars, Achievements",2,PDF,False
+RESSTU0018_02,STU0018,2,2025-08-19,94,Excellent,13,"Problem-solving, Docker, Scrum, Leadership",None,"Education, Achievements, Publications, Experience, Projects",2,DOCX,False
+RESSTU0018_03,STU0018,3,2025-12-31,56,Needs Improvement,11,"Problem-solving, Agile","Grammatical errors, No quantifiable achievements","Projects, Certifications, Extracurriculars, Experience, Skills",2,DOCX,False
+RESSTU0018_04,STU0018,4,2025-11-12,57,Needs Improvement,21,Leadership,"Poor formatting (columns/tables), Non-standard fonts","Education, Publications, Skills, Extracurriculars, Experience",2,PDF,True
+RESSTU0019_01,STU0019,1,2025-08-24,62,Needs Improvement,14,"Team collaboration, Problem-solving, Cloud, Docker",Poor formatting (columns/tables),"Certifications, Achievements, Experience, Extracurriculars, Education, Projects, Skills",2,PDF,False
+RESSTU0019_02,STU0019,2,2025-11-10,48,Needs Improvement,14,"Docker, Team collaboration","Grammatical errors, Too long (>2 pages), Non-standard fonts","Experience, Achievements, Skills, Projects, Education",1,PDF,True
+RESSTU0020_01,STU0020,1,2025-08-15,45,Needs Improvement,13,"Docker, Team collaboration, Leadership",Unclear job titles,"Achievements, Extracurriculars, Projects, Experience, Education",3,PDF,False
+RESSTU0020_02,STU0020,2,2025-11-12,66,Needs Improvement,9,"Docker, Scrum, Team collaboration","Unclear job titles, Non-standard fonts, Grammatical errors","Experience, Achievements, Projects, Publications, Certifications, Skills",1,DOCX,True
+RESSTU0021_01,STU0021,1,2025-09-01,53,Needs Improvement,18,"Cloud, Docker, Team collaboration","Poor formatting (columns/tables), Missing keywords","Education, Projects, Extracurriculars, Publications, Achievements",3,DOCX,False
+RESSTU0021_02,STU0021,2,2025-10-05,57,Needs Improvement,15,,Unclear job titles,"Experience, Achievements, Certifications, Publications, Extracurriculars, Skills",3,PDF,False
+RESSTU0021_03,STU0021,3,2025-11-30,64,Needs Improvement,17,"Team collaboration, Microservices, Docker","No quantifiable achievements, Unclear job titles, Grammatical errors","Certifications, Extracurriculars, Projects, Skills, Experience",1,PDF,True
+RESSTU0022_01,STU0022,1,2025-10-16,66,Needs Improvement,9,"Cloud, Docker, Microservices","Unclear job titles, Non-standard fonts","Skills, Publications, Achievements, Extracurriculars, Education, Certifications",3,PDF,True
+RESSTU0023_01,STU0023,1,2025-12-21,93,Excellent,19,"Problem-solving, Microservices, Leadership, Scrum",None,"Publications, Education, Skills, Experience, Certifications",2,PDF,False
+RESSTU0023_02,STU0023,2,2025-08-10,59,Needs Improvement,8,"Microservices, Docker, CI/CD, Leadership","Unclear job titles, Grammatical errors","Experience, Publications, Projects, Certifications, Extracurriculars",2,PDF,False
+RESSTU0023_03,STU0023,3,2025-10-18,50,Needs Improvement,24,"Scrum, Agile",Poor formatting (columns/tables),"Achievements, Education, Projects, Publications, Skills, Certifications",3,PDF,False
+RESSTU0023_04,STU0023,4,2025-08-05,62,Needs Improvement,15,"Problem-solving, Scrum, Team collaboration","Poor formatting (columns/tables), Grammatical errors","Extracurriculars, Education, Certifications, Publications, Projects",3,DOCX,True
+RESSTU0024_01,STU0024,1,2025-11-19,56,Needs Improvement,22,"CI/CD, Scrum, Leadership, Cloud","Poor formatting (columns/tables), No quantifiable achievements, Unclear job titles","Publications, Certifications, Extracurriculars, Experience, Education",1,PDF,True
+RESSTU0025_01,STU0025,1,2025-12-01,94,Excellent,18,Agile,None,"Experience, Publications, Extracurriculars, Projects, Achievements, Certifications",2,DOCX,True
+RESSTU0026_01,STU0026,1,2025-10-21,70,Good,16,"Team collaboration, Scrum, Docker, Leadership",None,"Experience, Education, Publications, Projects, Skills",3,PDF,False
+RESSTU0026_02,STU0026,2,2025-12-09,82,Good,13,"Cloud, Microservices",None,"Skills, Publications, Certifications, Achievements, Extracurriculars, Projects, Education",1,PDF,False
+RESSTU0026_03,STU0026,3,2025-11-19,53,Needs Improvement,22,Scrum,Poor formatting (columns/tables),"Extracurriculars, Skills, Publications, Achievements, Education, Certifications",1,PDF,True
+RESSTU0027_01,STU0027,1,2025-08-29,85,Excellent,23,"Scrum, Problem-solving",None,"Achievements, Publications, Projects, Extracurriculars, Skills, Education",2,PDF,True
+RESSTU0028_01,STU0028,1,2025-10-25,53,Needs Improvement,11,,Non-standard fonts,"Education, Publications, Skills, Certifications, Experience, Projects, Achievements",3,PDF,False
+RESSTU0028_02,STU0028,2,2025-11-07,71,Good,24,"Agile, Cloud, Microservices",None,"Projects, Certifications, Education, Experience, Achievements",1,DOCX,True
+RESSTU0029_01,STU0029,1,2025-10-28,91,Excellent,9,Problem-solving,None,"Certifications, Education, Projects, Experience, Skills, Achievements, Extracurriculars",2,PDF,False
+RESSTU0029_02,STU0029,2,2025-11-05,86,Excellent,19,"Microservices, Problem-solving, Leadership, Docker",None,"Achievements, Projects, Certifications, Extracurriculars, Experience, Education",1,PDF,True
+RESSTU0030_01,STU0030,1,2025-12-23,90,Excellent,10,Cloud,None,"Extracurriculars, Education, Certifications, Projects, Publications, Achievements",3,PDF,True
+RESSTU0031_01,STU0031,1,2025-09-09,65,Needs Improvement,8,"Scrum, Docker","Unclear job titles, Non-standard fonts, Grammatical errors","Publications, Extracurriculars, Certifications, Skills, Experience, Education, Projects",2,DOCX,False
+RESSTU0031_02,STU0031,2,2025-09-22,67,Needs Improvement,25,Docker,"Missing keywords, Unclear job titles","Experience, Achievements, Publications, Projects, Certifications, Skills, Education",2,PDF,True
+RESSTU0032_01,STU0032,1,2026-01-04,71,Good,23,"CI/CD, Team collaboration, Leadership, Microservices",None,"Publications, Extracurriculars, Achievements, Education, Projects",2,PDF,False
+RESSTU0032_02,STU0032,2,2025-10-22,94,Excellent,16,"Docker, Agile",None,"Projects, Experience, Certifications, Education, Achievements, Publications",2,PDF,False
+RESSTU0032_03,STU0032,3,2026-01-09,78,Good,25,"Scrum, Team collaboration, Docker, Leadership",None,"Projects, Achievements, Certifications, Education, Experience, Publications, Extracurriculars",2,PDF,False
+RESSTU0032_04,STU0032,4,2026-01-24,50,Needs Improvement,17,"Leadership, Microservices, Agile","Poor formatting (columns/tables), No quantifiable achievements, Non-standard fonts","Experience, Extracurriculars, Achievements, Publications, Education",2,PDF,True
+RESSTU0033_01,STU0033,1,2026-01-04,82,Good,20,"CI/CD, Leadership, Cloud, Team collaboration",None,"Experience, Skills, Extracurriculars, Certifications, Publications, Education, Projects",3,PDF,False
+RESSTU0033_02,STU0033,2,2025-10-28,69,Needs Improvement,9,CI/CD,"Unclear job titles, No quantifiable achievements","Publications, Extracurriculars, Certifications, Experience, Achievements",2,PDF,False
+RESSTU0033_03,STU0033,3,2026-01-08,76,Good,11,"Problem-solving, Docker",None,"Publications, Achievements, Skills, Projects, Certifications, Experience, Education",2,PDF,True
+RESSTU0034_01,STU0034,1,2026-01-10,60,Needs Improvement,25,Docker,"Non-standard fonts, Unclear job titles, No quantifiable achievements","Extracurriculars, Achievements, Projects, Experience, Publications, Certifications, Skills",1,DOCX,False
+RESSTU0034_02,STU0034,2,2025-09-09,73,Good,15,"Cloud, Team collaboration, CI/CD, Docker",None,"Experience, Extracurriculars, Education, Achievements, Certifications, Skills, Publications",1,DOCX,False
+RESSTU0034_03,STU0034,3,2026-01-25,73,Good,17,"Microservices, Cloud",None,"Achievements, Extracurriculars, Certifications, Publications, Experience, Projects",1,PDF,False
+RESSTU0034_04,STU0034,4,2025-09-19,49,Needs Improvement,10,"Microservices, Team collaboration","No quantifiable achievements, Non-standard fonts, Too long (>2 pages)","Extracurriculars, Skills, Publications, Certifications, Projects",2,PDF,True
+RESSTU0035_01,STU0035,1,2025-10-23,95,Excellent,13,Problem-solving,None,"Achievements, Education, Skills, Certifications, Publications",1,PDF,False
+RESSTU0035_02,STU0035,2,2025-08-21,90,Excellent,19,Docker,None,"Experience, Certifications, Projects, Education, Publications, Extracurriculars",2,DOCX,False
+RESSTU0035_03,STU0035,3,2025-11-30,93,Excellent,19,"Problem-solving, CI/CD, Scrum",None,"Skills, Certifications, Education, Experience, Publications",1,PDF,True
+RESSTU0036_01,STU0036,1,2025-10-07,52,Needs Improvement,15,"Leadership, Cloud, Team collaboration, Problem-solving",Missing keywords,"Achievements, Projects, Education, Skills, Extracurriculars",3,PDF,True
+RESSTU0037_01,STU0037,1,2026-01-01,54,Needs Improvement,22,"Cloud, Leadership, Docker","Missing keywords, Unclear job titles, Poor formatting (columns/tables)","Projects, Publications, Education, Achievements, Extracurriculars, Skills, Certifications",1,PDF,True
+RESSTU0038_01,STU0038,1,2025-12-26,81,Good,15,"Microservices, Problem-solving",None,"Education, Publications, Skills, Extracurriculars, Projects",3,PDF,False
+RESSTU0038_02,STU0038,2,2026-01-17,49,Needs Improvement,14,"Agile, Team collaboration, CI/CD, Cloud","Poor formatting (columns/tables), Too long (>2 pages), Missing keywords","Achievements, Extracurriculars, Skills, Education, Projects",3,PDF,False
+RESSTU0038_03,STU0038,3,2026-01-21,85,Excellent,15,"Cloud, Scrum",None,"Publications, Extracurriculars, Certifications, Skills, Projects, Experience, Education",3,PDF,False
+RESSTU0038_04,STU0038,4,2025-08-11,90,Excellent,8,,None,"Experience, Education, Achievements, Skills, Projects, Publications, Extracurriculars",2,PDF,True
+RESSTU0039_01,STU0039,1,2025-10-03,92,Excellent,16,"Team collaboration, Agile",None,"Education, Projects, Publications, Skills, Experience, Certifications, Achievements",1,PDF,True
+RESSTU0040_01,STU0040,1,2025-11-07,86,Excellent,25,"Leadership, Agile, Problem-solving, Team collaboration",None,"Projects, Education, Publications, Experience, Skills",2,PDF,True
+RESSTU0041_01,STU0041,1,2025-11-13,52,Needs Improvement,23,Agile,Grammatical errors,"Certifications, Projects, Extracurriculars, Education, Skills, Experience",2,PDF,False
+RESSTU0041_02,STU0041,2,2025-10-08,47,Needs Improvement,8,"Docker, CI/CD, Problem-solving, Microservices",Too long (>2 pages),"Publications, Education, Experience, Certifications, Projects, Extracurriculars, Skills",3,PDF,False
+RESSTU0041_03,STU0041,3,2025-11-28,48,Needs Improvement,12,,No quantifiable achievements,"Education, Projects, Extracurriculars, Experience, Achievements",3,DOCX,False
+RESSTU0041_04,STU0041,4,2025-12-10,58,Needs Improvement,18,"Leadership, Cloud",Poor formatting (columns/tables),"Certifications, Achievements, Projects, Education, Skills, Publications",3,PDF,True
+RESSTU0042_01,STU0042,1,2026-01-24,48,Needs Improvement,16,"CI/CD, Leadership, Microservices, Team collaboration","Grammatical errors, Too long (>2 pages), Unclear job titles","Education, Skills, Certifications, Extracurriculars, Publications, Achievements",1,PDF,True
+RESSTU0043_01,STU0043,1,2025-09-05,95,Excellent,12,"Docker, Leadership, Scrum, Microservices",None,"Achievements, Publications, Extracurriculars, Projects, Experience, Education",3,DOCX,False
+RESSTU0043_02,STU0043,2,2025-10-01,56,Needs Improvement,23,"CI/CD, Leadership","Poor formatting (columns/tables), Unclear job titles","Education, Projects, Experience, Skills, Extracurriculars",1,PDF,False
+RESSTU0043_03,STU0043,3,2025-09-06,94,Excellent,24,Docker,None,"Skills, Projects, Publications, Experience, Education, Extracurriculars, Achievements",1,PDF,True
+RESSTU0044_01,STU0044,1,2025-09-14,48,Needs Improvement,15,Microservices,"Unclear job titles, Too long (>2 pages)","Education, Achievements, Projects, Experience, Extracurriculars, Publications",1,DOCX,False
+RESSTU0044_02,STU0044,2,2026-01-27,82,Good,24,"Problem-solving, Microservices, Team collaboration, Scrum",None,"Skills, Achievements, Certifications, Experience, Education",1,PDF,False
+RESSTU0044_03,STU0044,3,2026-01-01,72,Good,19,"Team collaboration, Scrum",None,"Education, Experience, Achievements, Skills, Projects",2,PDF,False
+RESSTU0044_04,STU0044,4,2025-09-24,73,Good,20,,None,"Experience, Extracurriculars, Achievements, Projects, Publications, Education",3,PDF,True
+RESSTU0045_01,STU0045,1,2025-10-14,88,Excellent,14,,None,"Experience, Publications, Education, Achievements, Skills, Certifications, Extracurriculars",3,PDF,False
+RESSTU0045_02,STU0045,2,2026-01-05,45,Needs Improvement,14,"Leadership, Docker","No quantifiable achievements, Unclear job titles","Extracurriculars, Publications, Achievements, Experience, Skills, Projects",2,PDF,False
+RESSTU0045_03,STU0045,3,2025-10-01,84,Good,13,"CI/CD, Docker, Microservices",None,"Publications, Education, Experience, Certifications, Projects, Achievements",2,DOCX,True
+RESSTU0046_01,STU0046,1,2025-09-20,68,Needs Improvement,16,,Grammatical errors,"Achievements, Publications, Projects, Education, Experience, Extracurriculars",2,PDF,True
+RESSTU0047_01,STU0047,1,2025-12-31,67,Needs Improvement,20,"Team collaboration, CI/CD","Unclear job titles, Missing keywords","Projects, Skills, Achievements, Extracurriculars, Education, Publications",1,PDF,False
+RESSTU0047_02,STU0047,2,2025-10-12,72,Good,25,Scrum,None,"Education, Certifications, Experience, Publications, Achievements",2,DOCX,False
+RESSTU0047_03,STU0047,3,2025-12-28,49,Needs Improvement,8,,"No quantifiable achievements, Poor formatting (columns/tables)","Certifications, Experience, Projects, Skills, Education, Publications",1,PDF,True
+RESSTU0048_01,STU0048,1,2025-12-02,64,Needs Improvement,16,"Agile, Cloud, CI/CD, Leadership","Poor formatting (columns/tables), Non-standard fonts","Skills, Achievements, Experience, Certifications, Education, Projects, Publications",2,PDF,False
+RESSTU0048_02,STU0048,2,2025-12-21,64,Needs Improvement,25,Agile,"No quantifiable achievements, Too long (>2 pages), Unclear job titles","Skills, Extracurriculars, Education, Achievements, Certifications",1,PDF,False
+RESSTU0048_03,STU0048,3,2025-11-03,71,Good,22,"Team collaboration, Agile, Cloud",None,"Education, Projects, Publications, Extracurriculars, Experience, Skills, Achievements",1,PDF,False
+RESSTU0048_04,STU0048,4,2025-11-23,66,Needs Improvement,12,"Team collaboration, Cloud","Unclear job titles, Missing keywords","Skills, Achievements, Certifications, Projects, Extracurriculars, Publications",2,PDF,True
+RESSTU0049_01,STU0049,1,2025-09-05,77,Good,16,"Microservices, Problem-solving, CI/CD",None,"Experience, Projects, Achievements, Education, Certifications",2,PDF,False
+RESSTU0049_02,STU0049,2,2026-01-16,77,Good,20,"Cloud, Docker, CI/CD, Problem-solving",None,"Certifications, Experience, Skills, Publications, Extracurriculars, Projects, Achievements",2,PDF,False
+RESSTU0049_03,STU0049,3,2025-10-07,51,Needs Improvement,15,Agile,"Missing keywords, Too long (>2 pages)","Achievements, Projects, Education, Extracurriculars, Experience",2,PDF,False
+RESSTU0049_04,STU0049,4,2025-08-15,90,Excellent,13,"CI/CD, Scrum, Leadership",None,"Education, Publications, Achievements, Experience, Certifications",3,PDF,True
+RESSTU0050_01,STU0050,1,2025-08-13,58,Needs Improvement,23,"Scrum, Team collaboration, Microservices","Unclear job titles, Grammatical errors","Experience, Projects, Certifications, Extracurriculars, Publications, Achievements, Education",1,DOCX,False
+RESSTU0050_02,STU0050,2,2026-01-05,94,Excellent,19,,None,"Projects, Certifications, Publications, Experience, Achievements, Extracurriculars",1,PDF,False
+RESSTU0050_03,STU0050,3,2025-11-04,86,Excellent,8,"Problem-solving, Docker, Scrum, Team collaboration",None,"Skills, Certifications, Publications, Projects, Experience, Education, Extracurriculars",2,PDF,False
+RESSTU0050_04,STU0050,4,2025-10-20,45,Needs Improvement,16,Leadership,"Missing keywords, Poor formatting (columns/tables), Too long (>2 pages)","Achievements, Publications, Education, Extracurriculars, Certifications",1,PDF,True
+RESSTU0051_01,STU0051,1,2025-11-29,95,Excellent,16,,None,"Publications, Education, Certifications, Extracurriculars, Projects, Experience",2,DOCX,False
+RESSTU0051_02,STU0051,2,2026-01-06,46,Needs Improvement,14,"Problem-solving, Leadership",Too long (>2 pages),"Skills, Projects, Experience, Education, Certifications, Extracurriculars, Publications",3,DOCX,False
+RESSTU0051_03,STU0051,3,2025-08-29,90,Excellent,20,"Cloud, Problem-solving, Scrum, CI/CD",None,"Projects, Experience, Achievements, Skills, Education, Certifications",2,PDF,False
+RESSTU0051_04,STU0051,4,2025-10-31,84,Good,23,"Microservices, CI/CD, Cloud, Scrum",None,"Projects, Experience, Education, Skills, Achievements, Certifications",2,PDF,True
+RESSTU0052_01,STU0052,1,2025-09-09,86,Excellent,16,Docker,None,"Extracurriculars, Achievements, Projects, Skills, Experience, Certifications",1,PDF,True
+RESSTU0053_01,STU0053,1,2026-01-23,93,Excellent,20,Scrum,None,"Projects, Education, Skills, Achievements, Extracurriculars",1,DOCX,False
+RESSTU0053_02,STU0053,2,2025-09-09,69,Needs Improvement,16,"Team collaboration, CI/CD, Problem-solving","Unclear job titles, Too long (>2 pages), Non-standard fonts","Certifications, Skills, Projects, Experience, Publications, Extracurriculars, Achievements",1,PDF,True
+RESSTU0054_01,STU0054,1,2025-09-01,58,Needs Improvement,17,"CI/CD, Problem-solving, Cloud, Leadership",No quantifiable achievements,"Achievements, Experience, Publications, Extracurriculars, Certifications",3,PDF,False
+RESSTU0054_02,STU0054,2,2025-08-23,68,Needs Improvement,14,"Scrum, Agile, Docker, Leadership",Poor formatting (columns/tables),"Skills, Extracurriculars, Experience, Achievements, Education",2,PDF,False
+RESSTU0054_03,STU0054,3,2025-12-14,66,Needs Improvement,19,"Scrum, Docker, Agile","Poor formatting (columns/tables), No quantifiable achievements, Non-standard fonts","Projects, Skills, Education, Certifications, Experience, Extracurriculars, Publications",1,PDF,True
+RESSTU0055_01,STU0055,1,2025-11-18,79,Good,12,"Team collaboration, Docker, Leadership",None,"Publications, Experience, Achievements, Extracurriculars, Certifications",3,DOCX,False
+RESSTU0055_02,STU0055,2,2026-01-25,49,Needs Improvement,16,"Team collaboration, Microservices, Docker","Missing keywords, Non-standard fonts, Grammatical errors","Skills, Achievements, Publications, Projects, Certifications, Extracurriculars, Education",2,PDF,False
+RESSTU0055_03,STU0055,3,2025-11-10,81,Good,18,"Microservices, Team collaboration, CI/CD, Docker",None,"Education, Publications, Extracurriculars, Achievements, Skills, Projects",3,PDF,True
+RESSTU0056_01,STU0056,1,2025-08-16,85,Excellent,19,"Team collaboration, Scrum",None,"Extracurriculars, Certifications, Education, Experience, Skills",1,PDF,False
+RESSTU0056_02,STU0056,2,2025-09-03,58,Needs Improvement,10,Leadership,No quantifiable achievements,"Extracurriculars, Projects, Publications, Certifications, Achievements, Skills, Education",2,DOCX,True
+RESSTU0057_01,STU0057,1,2025-11-27,66,Needs Improvement,16,"Microservices, Scrum, CI/CD","Grammatical errors, Missing keywords","Achievements, Certifications, Publications, Experience, Education",1,PDF,False
+RESSTU0057_02,STU0057,2,2025-12-31,62,Needs Improvement,21,"Problem-solving, Microservices","Too long (>2 pages), Missing keywords, No quantifiable achievements","Extracurriculars, Certifications, Education, Experience, Skills",2,PDF,False
+RESSTU0057_03,STU0057,3,2025-10-11,80,Good,17,"Scrum, Agile, Docker, Microservices",None,"Skills, Achievements, Certifications, Experience, Education, Publications, Extracurriculars",3,PDF,True
+RESSTU0058_01,STU0058,1,2025-11-01,70,Good,8,,None,"Projects, Publications, Extracurriculars, Skills, Achievements",1,DOCX,False
+RESSTU0058_02,STU0058,2,2025-09-29,90,Excellent,17,"Docker, Agile, Team collaboration",None,"Projects, Extracurriculars, Skills, Certifications, Experience, Achievements",1,PDF,True
+RESSTU0059_01,STU0059,1,2025-12-04,50,Needs Improvement,15,"CI/CD, Agile",Poor formatting (columns/tables),"Education, Experience, Publications, Certifications, Extracurriculars, Projects, Skills",2,PDF,False
+RESSTU0059_02,STU0059,2,2025-11-04,55,Needs Improvement,18,"Leadership, Problem-solving, CI/CD",No quantifiable achievements,"Certifications, Projects, Achievements, Publications, Experience, Education",2,DOCX,False
+RESSTU0059_03,STU0059,3,2025-09-12,92,Excellent,17,"Team collaboration, Microservices, Problem-solving, Cloud",None,"Projects, Achievements, Experience, Skills, Publications, Education, Certifications",1,PDF,True
+RESSTU0060_01,STU0060,1,2025-09-30,77,Good,18,,None,"Publications, Experience, Certifications, Extracurriculars, Projects, Skills",3,PDF,False
+RESSTU0060_02,STU0060,2,2025-08-29,92,Excellent,23,"Scrum, Cloud",None,"Skills, Certifications, Extracurriculars, Publications, Achievements, Education, Projects",2,PDF,False
+RESSTU0060_03,STU0060,3,2025-10-27,77,Good,14,Leadership,None,"Experience, Skills, Certifications, Projects, Achievements, Publications, Education",3,PDF,True
+RESSTU0061_01,STU0061,1,2025-08-17,60,Needs Improvement,22,Microservices,"Missing keywords, Poor formatting (columns/tables), Grammatical errors","Experience, Extracurriculars, Achievements, Certifications, Education, Projects, Skills",1,PDF,True
+RESSTU0062_01,STU0062,1,2025-10-31,62,Needs Improvement,9,"Problem-solving, CI/CD, Team collaboration, Microservices","Too long (>2 pages), Poor formatting (columns/tables), Non-standard fonts","Education, Experience, Achievements, Projects, Certifications, Extracurriculars",2,PDF,False
+RESSTU0062_02,STU0062,2,2025-12-01,63,Needs Improvement,23,"Cloud, Scrum, Agile","Unclear job titles, Grammatical errors","Experience, Achievements, Publications, Projects, Skills, Extracurriculars, Certifications",1,DOCX,False
+RESSTU0062_03,STU0062,3,2026-01-05,73,Good,24,"CI/CD, Team collaboration",None,"Projects, Publications, Achievements, Experience, Certifications, Education, Skills",2,PDF,True
+RESSTU0063_01,STU0063,1,2025-09-23,63,Needs Improvement,9,"Agile, Scrum","Missing keywords, Poor formatting (columns/tables)","Projects, Achievements, Education, Publications, Certifications, Experience, Extracurriculars",1,PDF,True
+RESSTU0064_01,STU0064,1,2025-11-01,58,Needs Improvement,22,,Too long (>2 pages),"Skills, Extracurriculars, Certifications, Education, Projects",2,PDF,False
+RESSTU0064_02,STU0064,2,2025-12-08,82,Good,25,Scrum,None,"Achievements, Skills, Publications, Experience, Projects, Extracurriculars",2,DOCX,False
+RESSTU0064_03,STU0064,3,2025-08-13,66,Needs Improvement,25,Cloud,"No quantifiable achievements, Non-standard fonts, Too long (>2 pages)","Education, Skills, Publications, Achievements, Experience",3,PDF,False
+RESSTU0064_04,STU0064,4,2025-11-13,60,Needs Improvement,19,"Scrum, Team collaboration, Cloud","Unclear job titles, Non-standard fonts, Too long (>2 pages)","Achievements, Extracurriculars, Projects, Certifications, Publications, Experience",2,PDF,True
+RESSTU0065_01,STU0065,1,2025-09-10,88,Excellent,20,"Scrum, Cloud, Team collaboration, CI/CD",None,"Experience, Projects, Certifications, Publications, Achievements, Education, Extracurriculars",1,PDF,False
+RESSTU0065_02,STU0065,2,2025-11-05,76,Good,24,,None,"Publications, Achievements, Experience, Projects, Certifications",2,PDF,False
+RESSTU0065_03,STU0065,3,2026-01-01,93,Excellent,16,"Problem-solving, Agile, Leadership",None,"Projects, Skills, Achievements, Education, Certifications, Publications, Extracurriculars",2,PDF,False
+RESSTU0065_04,STU0065,4,2025-08-12,83,Good,11,Problem-solving,None,"Skills, Education, Publications, Experience, Extracurriculars, Achievements",3,DOCX,True
+RESSTU0066_01,STU0066,1,2025-12-10,70,Good,13,Scrum,None,"Projects, Experience, Certifications, Publications, Education, Skills",1,DOCX,False
+RESSTU0066_02,STU0066,2,2025-08-10,93,Excellent,9,"Agile, Team collaboration",None,"Publications, Education, Experience, Extracurriculars, Certifications, Projects",3,DOCX,False
+RESSTU0066_03,STU0066,3,2025-12-05,61,Needs Improvement,24,"Cloud, Problem-solving, Leadership",Unclear job titles,"Education, Experience, Extracurriculars, Publications, Projects",2,PDF,False
+RESSTU0066_04,STU0066,4,2025-09-24,48,Needs Improvement,19,"Agile, Team collaboration, Docker","Too long (>2 pages), Grammatical errors, Missing keywords","Extracurriculars, Certifications, Achievements, Publications, Education, Skills",1,DOCX,True
+RESSTU0067_01,STU0067,1,2025-11-13,56,Needs Improvement,8,"Microservices, CI/CD","Non-standard fonts, Missing keywords, Grammatical errors","Projects, Achievements, Education, Extracurriculars, Experience, Skills",1,PDF,False
+RESSTU0067_02,STU0067,2,2025-10-18,81,Good,18,Leadership,None,"Experience, Projects, Education, Extracurriculars, Achievements",1,PDF,True
+RESSTU0068_01,STU0068,1,2025-10-29,56,Needs Improvement,8,,Poor formatting (columns/tables),"Skills, Achievements, Education, Publications, Projects, Experience",3,PDF,False
+RESSTU0068_02,STU0068,2,2025-09-10,73,Good,21,"CI/CD, Team collaboration",None,"Experience, Projects, Education, Skills, Achievements",2,PDF,True
+RESSTU0069_01,STU0069,1,2026-01-05,91,Excellent,17,"Team collaboration, Problem-solving",None,"Experience, Education, Certifications, Publications, Skills, Achievements, Extracurriculars",2,DOCX,True
+RESSTU0070_01,STU0070,1,2025-09-08,54,Needs Improvement,24,Team collaboration,Poor formatting (columns/tables),"Achievements, Skills, Certifications, Projects, Publications, Experience, Education",2,DOCX,True
+RESSTU0071_01,STU0071,1,2025-10-07,93,Excellent,9,"Scrum, Microservices, Leadership",None,"Achievements, Skills, Education, Extracurriculars, Projects, Experience",1,PDF,True
+RESSTU0072_01,STU0072,1,2025-09-17,64,Needs Improvement,8,"Agile, Problem-solving, CI/CD","Unclear job titles, Poor formatting (columns/tables)","Skills, Experience, Certifications, Achievements, Education",2,PDF,False
+RESSTU0072_02,STU0072,2,2025-08-15,77,Good,17,"Team collaboration, Scrum, Agile, Microservices",None,"Experience, Certifications, Education, Achievements, Projects, Skills, Extracurriculars",2,PDF,False
+RESSTU0072_03,STU0072,3,2025-11-22,62,Needs Improvement,20,"CI/CD, Docker, Leadership","Missing keywords, Unclear job titles","Education, Skills, Achievements, Publications, Projects, Extracurriculars, Certifications",2,PDF,False
+RESSTU0072_04,STU0072,4,2025-10-27,55,Needs Improvement,20,"Scrum, Microservices","Grammatical errors, Unclear job titles","Experience, Publications, Certifications, Education, Skills, Achievements",1,PDF,True
+RESSTU0073_01,STU0073,1,2026-01-24,90,Excellent,12,"Problem-solving, Leadership, Scrum",None,"Education, Skills, Experience, Projects, Extracurriculars",1,DOCX,False
+RESSTU0073_02,STU0073,2,2026-01-17,93,Excellent,12,"Cloud, Scrum",None,"Achievements, Skills, Publications, Experience, Extracurriculars",1,PDF,False
+RESSTU0073_03,STU0073,3,2025-09-04,55,Needs Improvement,11,,"Grammatical errors, Unclear job titles, Poor formatting (columns/tables)","Extracurriculars, Achievements, Education, Certifications, Projects, Publications",2,PDF,True
+RESSTU0074_01,STU0074,1,2026-01-26,83,Good,12,,None,"Certifications, Experience, Skills, Achievements, Education",1,PDF,False
+RESSTU0074_02,STU0074,2,2025-09-21,69,Needs Improvement,23,"Agile, Leadership","Unclear job titles, Non-standard fonts, No quantifiable achievements","Skills, Achievements, Publications, Projects, Education, Extracurriculars",3,PDF,False
+RESSTU0074_03,STU0074,3,2025-11-25,49,Needs Improvement,20,"CI/CD, Problem-solving, Scrum, Agile",Missing keywords,"Experience, Projects, Education, Achievements, Extracurriculars, Skills, Certifications",2,PDF,True
+RESSTU0075_01,STU0075,1,2025-12-27,74,Good,25,"Cloud, Scrum, Leadership",None,"Education, Experience, Achievements, Projects, Certifications",1,DOCX,False
+RESSTU0075_02,STU0075,2,2025-08-31,55,Needs Improvement,16,Leadership,"Non-standard fonts, Missing keywords, Too long (>2 pages)","Education, Achievements, Certifications, Skills, Publications",2,PDF,True
+RESSTU0076_01,STU0076,1,2025-09-08,81,Good,17,CI/CD,None,"Extracurriculars, Skills, Achievements, Experience, Projects, Publications",2,PDF,True
+RESSTU0077_01,STU0077,1,2025-12-01,77,Good,9,Microservices,None,"Certifications, Publications, Education, Experience, Skills",1,PDF,False
+RESSTU0077_02,STU0077,2,2026-01-12,92,Excellent,12,,None,"Skills, Achievements, Extracurriculars, Experience, Publications",2,DOCX,False
+RESSTU0077_03,STU0077,3,2025-11-22,78,Good,24,Leadership,None,"Achievements, Extracurriculars, Skills, Education, Certifications, Projects, Publications",1,PDF,True
+RESSTU0078_01,STU0078,1,2025-08-08,76,Good,14,"Cloud, CI/CD, Leadership",None,"Certifications, Extracurriculars, Experience, Publications, Education, Projects",2,DOCX,True
+RESSTU0079_01,STU0079,1,2025-11-10,53,Needs Improvement,17,"Cloud, Docker, Problem-solving, Team collaboration","Grammatical errors, Non-standard fonts","Skills, Experience, Education, Achievements, Projects",1,DOCX,True
+RESSTU0080_01,STU0080,1,2026-01-03,53,Needs Improvement,18,"Cloud, Scrum, Team collaboration","Non-standard fonts, Unclear job titles, No quantifiable achievements","Experience, Skills, Certifications, Projects, Publications",2,PDF,False
+RESSTU0080_02,STU0080,2,2025-11-28,51,Needs Improvement,15,,"Missing keywords, Too long (>2 pages), Poor formatting (columns/tables)","Extracurriculars, Achievements, Experience, Certifications, Skills, Education, Projects",1,PDF,True
+RESSTU0081_01,STU0081,1,2025-11-07,48,Needs Improvement,14,"Docker, Microservices, Scrum","Poor formatting (columns/tables), Missing keywords","Experience, Certifications, Skills, Extracurriculars, Achievements, Publications",2,PDF,False
+RESSTU0081_02,STU0081,2,2025-08-14,95,Excellent,16,Cloud,None,"Extracurriculars, Publications, Experience, Skills, Certifications, Education, Achievements",2,PDF,False
+RESSTU0081_03,STU0081,3,2025-10-25,55,Needs Improvement,13,Problem-solving,"Non-standard fonts, Unclear job titles","Extracurriculars, Education, Publications, Achievements, Projects",2,PDF,False
+RESSTU0081_04,STU0081,4,2025-08-10,65,Needs Improvement,13,"Cloud, Microservices, Team collaboration, Leadership","Non-standard fonts, Missing keywords, No quantifiable achievements","Skills, Extracurriculars, Publications, Achievements, Projects",1,DOCX,True
+RESSTU0082_01,STU0082,1,2025-09-15,86,Excellent,23,"Cloud, Docker, Microservices",None,"Education, Projects, Certifications, Skills, Achievements, Publications",1,DOCX,False
+RESSTU0082_02,STU0082,2,2025-08-26,53,Needs Improvement,24,"Leadership, Problem-solving, Microservices, Cloud","Poor formatting (columns/tables), Grammatical errors, No quantifiable achievements","Certifications, Skills, Experience, Education, Projects, Achievements",1,PDF,True
+RESSTU0083_01,STU0083,1,2025-11-15,65,Needs Improvement,13,"Scrum, Agile, Leadership, Cloud","Grammatical errors, Unclear job titles, Too long (>2 pages)","Extracurriculars, Achievements, Experience, Education, Certifications, Publications",1,PDF,False
+RESSTU0083_02,STU0083,2,2025-12-05,92,Excellent,20,"Microservices, Cloud, CI/CD",None,"Education, Skills, Projects, Extracurriculars, Experience, Certifications",2,PDF,False
+RESSTU0083_03,STU0083,3,2025-10-04,84,Good,17,"Team collaboration, Agile, Microservices, Problem-solving",None,"Achievements, Projects, Education, Skills, Experience, Certifications",2,PDF,False
+RESSTU0083_04,STU0083,4,2025-09-17,51,Needs Improvement,10,"Team collaboration, Problem-solving, Microservices","Non-standard fonts, Unclear job titles","Extracurriculars, Publications, Projects, Education, Achievements, Experience",2,DOCX,True
+RESSTU0084_01,STU0084,1,2025-12-08,75,Good,24,,None,"Projects, Experience, Publications, Skills, Achievements, Extracurriculars, Certifications",2,DOCX,False
+RESSTU0084_02,STU0084,2,2025-11-30,59,Needs Improvement,12,"CI/CD, Microservices","Grammatical errors, Unclear job titles","Education, Extracurriculars, Publications, Projects, Experience",2,PDF,True
+RESSTU0085_01,STU0085,1,2025-11-20,74,Good,15,,None,"Projects, Skills, Achievements, Certifications, Publications, Education, Experience",2,PDF,True
+RESSTU0086_01,STU0086,1,2026-01-12,82,Good,9,"Problem-solving, Team collaboration, Docker, Scrum",None,"Experience, Education, Projects, Skills, Publications, Certifications",1,PDF,False
+RESSTU0086_02,STU0086,2,2025-08-29,63,Needs Improvement,13,"Cloud, Leadership, Scrum, CI/CD","Non-standard fonts, Missing keywords","Certifications, Projects, Experience, Extracurriculars, Publications, Education, Skills",1,PDF,False
+RESSTU0086_03,STU0086,3,2026-01-02,49,Needs Improvement,9,"Leadership, CI/CD, Cloud",Unclear job titles,"Extracurriculars, Publications, Achievements, Certifications, Education, Skills, Experience",1,PDF,True
+RESSTU0087_01,STU0087,1,2025-11-03,54,Needs Improvement,19,"CI/CD, Scrum, Agile","No quantifiable achievements, Poor formatting (columns/tables), Missing keywords","Experience, Publications, Extracurriculars, Achievements, Projects, Education, Certifications",1,PDF,True
+RESSTU0088_01,STU0088,1,2026-01-13,91,Excellent,10,,None,"Projects, Achievements, Extracurriculars, Certifications, Skills, Education, Experience",2,PDF,False
+RESSTU0088_02,STU0088,2,2025-10-14,84,Good,25,"Cloud, Leadership, Microservices",None,"Certifications, Extracurriculars, Education, Achievements, Publications, Projects, Skills",2,PDF,False
+RESSTU0088_03,STU0088,3,2025-11-07,53,Needs Improvement,15,,"Too long (>2 pages), Missing keywords, Grammatical errors","Extracurriculars, Publications, Skills, Experience, Certifications",3,PDF,False
+RESSTU0088_04,STU0088,4,2025-10-31,81,Good,18,"Microservices, Problem-solving, CI/CD, Agile",None,"Projects, Extracurriculars, Publications, Achievements, Skills, Experience",2,PDF,True
+RESSTU0089_01,STU0089,1,2025-12-14,66,Needs Improvement,18,"Microservices, Agile, CI/CD, Cloud",No quantifiable achievements,"Extracurriculars, Publications, Experience, Education, Certifications, Achievements, Skills",1,PDF,False
+RESSTU0089_02,STU0089,2,2025-11-07,60,Needs Improvement,11,,Poor formatting (columns/tables),"Achievements, Experience, Projects, Skills, Publications",2,PDF,False
+RESSTU0089_03,STU0089,3,2026-01-09,50,Needs Improvement,8,,"No quantifiable achievements, Non-standard fonts, Unclear job titles","Skills, Education, Achievements, Projects, Extracurriculars, Experience",1,DOCX,True
+RESSTU0090_01,STU0090,1,2025-12-28,95,Excellent,20,"Cloud, Docker, Team collaboration, Microservices",None,"Achievements, Education, Certifications, Projects, Experience, Skills",2,PDF,False
+RESSTU0090_02,STU0090,2,2025-10-24,49,Needs Improvement,12,"Cloud, CI/CD, Team collaboration, Microservices",Non-standard fonts,"Education, Publications, Experience, Skills, Certifications, Achievements, Projects",3,DOCX,True
+RESSTU0091_01,STU0091,1,2025-08-16,73,Good,13,"CI/CD, Agile, Scrum",None,"Achievements, Projects, Experience, Publications, Skills, Certifications, Extracurriculars",3,PDF,False
+RESSTU0091_02,STU0091,2,2025-11-10,70,Good,10,Leadership,None,"Skills, Projects, Education, Experience, Publications, Certifications",2,PDF,True
+RESSTU0092_01,STU0092,1,2025-09-03,52,Needs Improvement,16,,"Poor formatting (columns/tables), No quantifiable achievements, Non-standard fonts","Experience, Achievements, Education, Skills, Projects",2,PDF,False
+RESSTU0092_02,STU0092,2,2025-11-11,51,Needs Improvement,16,"Microservices, Leadership","Missing keywords, Poor formatting (columns/tables)","Experience, Achievements, Extracurriculars, Projects, Publications, Certifications",1,PDF,False
+RESSTU0092_03,STU0092,3,2025-08-25,93,Excellent,13,"Cloud, Docker, Leadership",None,"Skills, Experience, Extracurriculars, Achievements, Projects, Publications, Education",2,PDF,False
+RESSTU0092_04,STU0092,4,2025-11-23,89,Excellent,20,"Team collaboration, Leadership",None,"Extracurriculars, Certifications, Education, Projects, Publications",2,DOCX,True
+RESSTU0093_01,STU0093,1,2025-10-10,93,Excellent,17,Problem-solving,None,"Certifications, Projects, Education, Publications, Achievements",3,PDF,False
+RESSTU0093_02,STU0093,2,2026-01-19,63,Needs Improvement,18,"CI/CD, Docker, Leadership",Unclear job titles,"Extracurriculars, Publications, Projects, Certifications, Experience, Education, Achievements",2,DOCX,False
+RESSTU0093_03,STU0093,3,2025-11-11,94,Excellent,12,"CI/CD, Agile, Cloud, Team collaboration",None,"Achievements, Education, Certifications, Experience, Skills, Publications, Projects",3,PDF,False
+RESSTU0093_04,STU0093,4,2025-08-11,93,Excellent,12,"Cloud, CI/CD, Microservices",None,"Experience, Publications, Education, Certifications, Extracurriculars",2,PDF,True
+RESSTU0094_01,STU0094,1,2025-08-09,69,Needs Improvement,11,,"Grammatical errors, Missing keywords, No quantifiable achievements","Projects, Skills, Extracurriculars, Education, Experience",1,PDF,False
+RESSTU0094_02,STU0094,2,2025-08-17,88,Excellent,8,,None,"Education, Projects, Achievements, Certifications, Extracurriculars, Publications",1,PDF,False
+RESSTU0094_03,STU0094,3,2025-08-29,45,Needs Improvement,24,Docker,"Unclear job titles, Missing keywords, Too long (>2 pages)","Education, Extracurriculars, Publications, Projects, Skills, Achievements, Certifications",2,PDF,False
+RESSTU0094_04,STU0094,4,2025-12-17,64,Needs Improvement,22,,Non-standard fonts,"Skills, Extracurriculars, Experience, Publications, Certifications",2,PDF,True
+RESSTU0095_01,STU0095,1,2025-08-09,84,Good,11,Leadership,None,"Certifications, Projects, Publications, Education, Experience, Skills, Achievements",2,PDF,False
+RESSTU0095_02,STU0095,2,2025-12-23,67,Needs Improvement,17,"Docker, Microservices, CI/CD","No quantifiable achievements, Unclear job titles, Non-standard fonts","Education, Projects, Skills, Publications, Achievements, Extracurriculars",1,PDF,True
+RESSTU0096_01,STU0096,1,2025-11-27,90,Excellent,12,,None,"Achievements, Extracurriculars, Experience, Projects, Publications",3,PDF,False
+RESSTU0096_02,STU0096,2,2025-12-25,86,Excellent,8,"Agile, Microservices",None,"Experience, Skills, Certifications, Publications, Education, Projects, Achievements",1,PDF,False
+RESSTU0096_03,STU0096,3,2026-01-15,71,Good,24,"Agile, Team collaboration, CI/CD, Microservices",None,"Certifications, Extracurriculars, Projects, Education, Experience, Publications, Achievements",2,PDF,True
+RESSTU0097_01,STU0097,1,2025-09-08,85,Excellent,16,"Problem-solving, CI/CD",None,"Projects, Certifications, Extracurriculars, Publications, Achievements, Experience, Skills",1,PDF,True
+RESSTU0098_01,STU0098,1,2026-01-20,50,Needs Improvement,24,Docker,"Non-standard fonts, No quantifiable achievements, Missing keywords","Achievements, Publications, Projects, Experience, Extracurriculars, Education, Certifications",1,PDF,False
+RESSTU0098_02,STU0098,2,2025-10-21,63,Needs Improvement,9,"Leadership, Team collaboration, Problem-solving","Non-standard fonts, Grammatical errors, Poor formatting (columns/tables)","Skills, Achievements, Projects, Experience, Education",1,DOCX,False
+RESSTU0098_03,STU0098,3,2025-10-29,85,Excellent,24,"Cloud, Agile",None,"Skills, Extracurriculars, Publications, Projects, Certifications, Education",1,PDF,False
+RESSTU0098_04,STU0098,4,2025-10-03,84,Good,17,"Problem-solving, Agile, Docker, Leadership",None,"Skills, Projects, Education, Publications, Certifications",1,PDF,True
+RESSTU0099_01,STU0099,1,2025-11-14,60,Needs Improvement,23,"Microservices, Leadership","Poor formatting (columns/tables), Non-standard fonts, Unclear job titles","Certifications, Extracurriculars, Achievements, Publications, Projects",1,PDF,False
+RESSTU0099_02,STU0099,2,2025-11-06,63,Needs Improvement,18,"Microservices, Agile, Scrum","Too long (>2 pages), Poor formatting (columns/tables), Non-standard fonts","Achievements, Certifications, Education, Extracurriculars, Publications",2,PDF,False
+RESSTU0099_03,STU0099,3,2025-08-25,50,Needs Improvement,19,"Team collaboration, Docker, Cloud","No quantifiable achievements, Too long (>2 pages), Grammatical errors","Extracurriculars, Skills, Achievements, Education, Experience, Publications",1,PDF,False
+RESSTU0099_04,STU0099,4,2026-01-01,63,Needs Improvement,17,"Docker, Agile, CI/CD, Microservices","No quantifiable achievements, Grammatical errors, Too long (>2 pages)","Experience, Publications, Projects, Achievements, Education, Extracurriculars",1,PDF,True
+RESSTU0100_01,STU0100,1,2025-08-25,81,Good,10,"Microservices, Scrum, CI/CD",None,"Projects, Certifications, Education, Skills, Experience, Publications, Achievements",1,PDF,False
+RESSTU0100_02,STU0100,2,2026-01-10,81,Good,17,"Microservices, CI/CD, Team collaboration",None,"Certifications, Extracurriculars, Education, Skills, Experience, Achievements",3,PDF,False
+RESSTU0100_03,STU0100,3,2025-10-03,45,Needs Improvement,11,Scrum,"Poor formatting (columns/tables), Grammatical errors, Missing keywords","Experience, Education, Projects, Certifications, Publications, Achievements",1,DOCX,False
+RESSTU0100_04,STU0100,4,2026-01-19,47,Needs Improvement,13,"CI/CD, Leadership, Agile, Team collaboration","Grammatical errors, Non-standard fonts, Too long (>2 pages)","Achievements, Skills, Certifications, Publications, Extracurriculars, Projects, Experience",1,PDF,True

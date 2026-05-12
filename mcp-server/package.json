@@ -1,0 +1,24 @@
+{
+  "name": "university-platform-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for Multi-Stakeholder Academic Intelligence Platform - use with Claude Desktop",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "mcp",
+    "claude",
+    "university",
+    "placement"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "axios": "^1.6.0",
+    "dotenv": "^16.0.0",
+    "zod": "^3.22.0"
+  }
+}

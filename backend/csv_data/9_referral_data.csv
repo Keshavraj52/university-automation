@@ -1,0 +1,151 @@
+referral_id,student_id,company_name,referred_by,referral_date,referral_status,alumni_college,alumni_graduation_year,alumni_current_role,notes
+REF0001,STU0025,Deloitte,Vikram Sharma,2025-11-27,Interview Scheduled,IIIT Bangalore,2017,Principal Engineer,Excellent projects portfolio
+REF0002,STU0015,Netflix,Sneha Singh,2026-01-16,Rejected,NIT Trichy,2015,Tech Lead,Good cultural fit
+REF0003,STU0025,Robinhood,Vikram Sharma,2025-10-21,Rejected,NIT Surathkal,2021,Tech Lead,Good cultural fit
+REF0004,STU0082,VMware,Vikram Sharma,2026-01-03,Rejected,NIT Surathkal,2017,Staff Engineer,Strong technical background
+REF0005,STU0009,Citadel,Sneha Reddy,2025-12-23,Interview Scheduled,SRM University,2016,Staff Engineer,Strong technical background
+REF0006,STU0096,Oracle,Rahul Reddy,2025-11-01,Interview Scheduled,NIT Surathkal,2019,Senior SDE,Referred for specific team opening
+REF0007,STU0004,Reddit,Priya Singh,2025-11-30,Interview Scheduled,IIT Delhi,2021,Senior SDE,Referred for specific team opening
+REF0008,STU0058,Databricks,Vikram Patel,2025-11-07,Interview Scheduled,IIT Delhi,2016,Senior SDE,Strong technical background
+REF0009,STU0058,EY,Vikram Kumar,2025-12-24,Rejected,IIIT Bangalore,2021,Principal Engineer,Excellent projects portfolio
+REF0010,STU0089,Bain & Company,Amit Patel,2025-10-17,Interview Scheduled,IIIT Bangalore,2023,Staff Engineer,Strong technical background
+REF0011,STU0070,CRED,Sneha Sharma,2025-11-03,Pending,Manipal Institute,2020,Principal Engineer,Needs more experience
+REF0012,STU0013,Adobe,Vikram Singh,2026-01-15,Interview Scheduled,BITS Pilani,2022,Engineering Manager,Referred for specific team opening
+REF0013,STU0070,Unacademy,Amit Kumar,2025-11-21,Interview Scheduled,SRM University,2016,Principal Engineer,Excellent projects portfolio
+REF0014,STU0060,Salesforce,Sneha Singh,2025-12-20,Pending,BITS Pilani,2019,Engineering Manager,Strong technical background
+REF0015,STU0084,Palantir,Vikram Patel,2025-12-17,Rejected,IIT Kanpur,2019,Senior SDE,Referred for specific team opening
+REF0016,STU0073,Goldman Sachs,Priya Singh,2025-12-17,Hired,IIT Madras,2022,Engineering Manager,Referred for specific team opening
+REF0017,STU0028,Stripe,Sneha Sharma,2026-01-05,Pending,BITS Pilani,2022,Staff Engineer,Excellent projects portfolio
+REF0018,STU0064,Deloitte,Sneha Reddy,2025-10-26,Rejected,IIIT Bangalore,2020,Staff Engineer,Needs more experience
+REF0019,STU0027,PhonePe,Vikram Kumar,2025-11-14,Interview Scheduled,Manipal Institute,2015,Staff Engineer,Needs more experience
+REF0020,STU0055,Barclays,Rahul Singh,2026-01-04,Interview Scheduled,IIIT Bangalore,2021,Principal Engineer,Excellent projects portfolio
+REF0021,STU0057,Jane Street,Amit Sharma,2025-11-20,Hired,IIT Delhi,2020,Tech Lead,Excellent projects portfolio
+REF0022,STU0060,Jane Street,Amit Singh,2025-10-14,Rejected,IIIT Hyderabad,2021,Staff Engineer,Referred for specific team opening
+REF0023,STU0061,HCL,Sneha Patel,2025-12-07,Rejected,IIIT Hyderabad,2023,Staff Engineer,Needs more experience
+REF0024,STU0065,Atlassian,Rahul Kumar,2025-12-09,Rejected,IIT Delhi,2018,Engineering Manager,Referred for specific team opening
+REF0025,STU0057,Cisco,Vikram Reddy,2025-12-30,Hired,VIT Vellore,2016,Engineering Manager,Good cultural fit
+REF0026,STU0079,IBM,Priya Patel,2026-01-17,Pending,SRM University,2017,Tech Lead,Needs more experience
+REF0027,STU0045,Ola,Sneha Sharma,2026-01-27,Interview Scheduled,NIT Surathkal,2020,Staff Engineer,Referred for specific team opening
+REF0028,STU0052,Uber,Rahul Patel,2026-01-06,Rejected,NIT Surathkal,2022,Tech Lead,Strong technical background
+REF0029,STU0003,KPMG,Vikram Singh,2026-01-08,Pending,NIT Surathkal,2021,Engineering Manager,Needs more experience
+REF0030,STU0070,Paytm,Sneha Singh,2025-12-16,Rejected,IIT Delhi,2023,Principal Engineer,Excellent projects portfolio
+REF0031,STU0047,BCG,Sneha Reddy,2026-01-08,Rejected,IIT Kharagpur,2022,Tech Lead,Good cultural fit
+REF0032,STU0065,Zoom,Vikram Reddy,2025-12-13,Rejected,IIT Kharagpur,2015,Staff Engineer,Referred for specific team opening
+REF0033,STU0028,Atlassian,Rahul Patel,2025-11-16,Interview Scheduled,Manipal Institute,2018,Tech Lead,Needs more experience
+REF0034,STU0057,DE Shaw,Priya Patel,2026-01-06,Hired,NIT Trichy,2023,Principal Engineer,Strong technical background
+REF0035,STU0038,Netflix,Vikram Singh,2025-10-27,Interview Scheduled,BITS Pilani,2016,Principal Engineer,Excellent projects portfolio
+REF0036,STU0030,Wipro,Vikram Sharma,2026-01-23,Hired,IIT Bombay,2021,Engineering Manager,Good cultural fit
+REF0037,STU0041,Cognizant,Amit Sharma,2025-11-25,Interview Scheduled,IIT Delhi,2015,Engineering Manager,Excellent projects portfolio
+REF0038,STU0015,Google,Amit Kumar,2026-01-18,Rejected,IIT Delhi,2022,Staff Engineer,Good cultural fit
+REF0039,STU0096,VMware,Priya Patel,2025-11-16,Rejected,IIT Kanpur,2017,Tech Lead,Excellent projects portfolio
+REF0040,STU0039,Snap,Sneha Patel,2026-01-04,Rejected,IIT Bombay,2019,Principal Engineer,Referred for specific team opening
+REF0041,STU0017,Cognizant,Rahul Reddy,2025-10-05,Rejected,VIT Vellore,2019,Engineering Manager,Strong technical background
+REF0042,STU0081,Microsoft,Amit Sharma,2025-12-08,Hired,IIT Kanpur,2019,Tech Lead,Strong technical background
+REF0043,STU0067,LinkedIn,Sneha Sharma,2025-10-19,Interview Scheduled,IIT Kanpur,2015,Staff Engineer,Strong technical background
+REF0044,STU0020,PayPal,Amit Sharma,2025-10-22,Rejected,IIIT Hyderabad,2016,Engineering Manager,Good cultural fit
+REF0045,STU0049,Paytm,Amit Patel,2025-10-25,Pending,IIT Madras,2017,Staff Engineer,Good cultural fit
+REF0046,STU0061,Accenture,Priya Kumar,2025-11-05,Pending,SRM University,2016,Staff Engineer,Strong technical background
+REF0047,STU0077,EY,Amit Singh,2025-10-13,Interview Scheduled,NIT Trichy,2020,Principal Engineer,Strong technical background
+REF0048,STU0059,Nvidia,Amit Reddy,2025-10-04,Rejected,VIT Vellore,2017,Tech Lead,Excellent projects portfolio
+REF0049,STU0094,Quora,Sneha Patel,2025-10-10,Interview Scheduled,IIIT Hyderabad,2016,Engineering Manager,Excellent projects portfolio
+REF0050,STU0033,Oracle,Sneha Singh,2026-01-15,Interview Scheduled,BITS Pilani,2015,Engineering Manager,Needs more experience
+REF0051,STU0085,AMD,Vikram Sharma,2026-01-26,Interview Scheduled,SRM University,2017,Tech Lead,Referred for specific team opening
+REF0052,STU0085,Snowflake,Priya Singh,2026-01-12,Rejected,IIT Kharagpur,2021,Tech Lead,Strong technical background
+REF0053,STU0019,HCL,Rahul Singh,2025-10-29,Interview Scheduled,Manipal Institute,2023,Engineering Manager,Strong technical background
+REF0054,STU0091,Dropbox,Amit Singh,2025-10-28,Rejected,BITS Pilani,2017,Engineering Manager,Good cultural fit
+REF0055,STU0064,Stripe,Vikram Sharma,2025-11-04,Hired,IIT Kanpur,2016,Senior SDE,Excellent projects portfolio
+REF0056,STU0027,Coinbase,Vikram Sharma,2026-01-12,Rejected,VIT Vellore,2020,Tech Lead,Referred for specific team opening
+REF0057,STU0078,Urban Company,Vikram Reddy,2025-12-06,Rejected,IIT Madras,2020,Principal Engineer,Strong technical background
+REF0058,STU0008,Tech Mahindra,Priya Singh,2025-10-31,Rejected,VIT Vellore,2015,Engineering Manager,Strong technical background
+REF0059,STU0067,HCL,Amit Patel,2025-11-08,Interview Scheduled,Manipal Institute,2020,Engineering Manager,Strong technical background
+REF0060,STU0090,Coinbase,Sneha Reddy,2025-12-17,Interview Scheduled,IIT Kanpur,2019,Principal Engineer,Excellent projects portfolio
+REF0061,STU0097,DoorDash,Amit Singh,2025-10-11,Interview Scheduled,IIT Madras,2020,Engineering Manager,Strong technical background
+REF0062,STU0070,CRED,Sneha Kumar,2025-12-17,Interview Scheduled,IIT Delhi,2023,Senior SDE,Needs more experience
+REF0063,STU0027,McKinsey,Rahul Kumar,2026-01-21,Interview Scheduled,BITS Pilani,2018,Principal Engineer,Needs more experience
+REF0064,STU0092,Uber,Amit Reddy,2025-12-15,Interview Scheduled,IIT Bombay,2023,Engineering Manager,Good cultural fit
+REF0065,STU0028,Cognizant,Sneha Singh,2026-01-27,Interview Scheduled,NIT Surathkal,2016,Engineering Manager,Referred for specific team opening
+REF0066,STU0083,Bloomberg,Amit Reddy,2025-11-23,Pending,NIT Trichy,2017,Engineering Manager,Referred for specific team opening
+REF0067,STU0012,Palantir,Sneha Sharma,2025-10-30,Rejected,IIT Kanpur,2015,Principal Engineer,Excellent projects portfolio
+REF0068,STU0085,Tech Mahindra,Rahul Sharma,2025-12-16,Rejected,BITS Pilani,2018,Senior SDE,Referred for specific team opening
+REF0069,STU0031,Infosys,Priya Reddy,2025-12-18,Rejected,IIT Kharagpur,2018,Principal Engineer,Needs more experience
+REF0070,STU0010,ServiceNow,Sneha Reddy,2025-10-21,Rejected,SRM University,2022,Principal Engineer,Needs more experience
+REF0071,STU0089,Ola,Amit Reddy,2025-11-04,Rejected,IIT Kharagpur,2023,Senior SDE,Good cultural fit
+REF0072,STU0037,Bain & Company,Rahul Reddy,2025-12-20,Interview Scheduled,BITS Pilani,2017,Staff Engineer,Excellent projects portfolio
+REF0073,STU0061,Intel,Sneha Sharma,2026-01-27,Interview Scheduled,IIT Delhi,2022,Senior SDE,Strong technical background
+REF0074,STU0013,KPMG,Vikram Sharma,2025-10-25,Hired,IIT Kanpur,2016,Principal Engineer,Good cultural fit
+REF0075,STU0008,Shopify,Vikram Patel,2026-01-16,Hired,IIT Kanpur,2022,Staff Engineer,Excellent projects portfolio
+REF0076,STU0043,Unacademy,Vikram Reddy,2025-11-02,Interview Scheduled,IIT Madras,2016,Principal Engineer,Excellent projects portfolio
+REF0077,STU0023,Accenture,Priya Kumar,2025-10-05,Rejected,IIIT Hyderabad,2016,Tech Lead,Good cultural fit
+REF0078,STU0085,McKinsey,Priya Reddy,2025-12-26,Rejected,IIT Delhi,2019,Engineering Manager,Strong technical background
+REF0079,STU0047,Bloomberg,Vikram Reddy,2025-10-15,Rejected,IIT Madras,2017,Tech Lead,Good cultural fit
+REF0080,STU0076,TCS,Sneha Sharma,2026-01-09,Hired,NIT Trichy,2021,Principal Engineer,Needs more experience
+REF0081,STU0064,Jane Street,Vikram Sharma,2025-10-14,Rejected,NIT Trichy,2023,Tech Lead,Good cultural fit
+REF0082,STU0067,Zoho,Priya Patel,2025-12-26,Pending,IIT Kharagpur,2023,Principal Engineer,Needs more experience
+REF0083,STU0016,Amazon,Amit Patel,2025-12-26,Rejected,IIIT Bangalore,2016,Staff Engineer,Referred for specific team opening
+REF0084,STU0044,Reddit,Sneha Reddy,2025-10-11,Rejected,NIT Trichy,2019,Engineering Manager,Strong technical background
+REF0085,STU0091,Meesho,Vikram Singh,2025-12-30,Rejected,IIT Delhi,2016,Engineering Manager,Good cultural fit
+REF0086,STU0049,HCL,Sneha Sharma,2025-12-08,Hired,SRM University,2019,Tech Lead,Needs more experience
+REF0087,STU0055,Adobe,Amit Kumar,2025-12-15,Hired,NIT Trichy,2021,Tech Lead,Good cultural fit
+REF0088,STU0064,Pinterest,Rahul Reddy,2026-01-20,Rejected,IIT Bombay,2021,Principal Engineer,Excellent projects portfolio
+REF0089,STU0023,Dropbox,Rahul Patel,2025-12-17,Pending,IIT Bombay,2020,Tech Lead,Strong technical background
+REF0090,STU0024,ServiceNow,Rahul Reddy,2025-11-12,Pending,IIIT Hyderabad,2015,Engineering Manager,Referred for specific team opening
+REF0091,STU0042,Morgan Stanley,Rahul Kumar,2025-11-17,Rejected,Manipal Institute,2021,Tech Lead,Needs more experience
+REF0092,STU0052,JP Morgan,Priya Patel,2025-10-28,Interview Scheduled,SRM University,2017,Principal Engineer,Good cultural fit
+REF0093,STU0021,Flipkart,Rahul Sharma,2025-12-12,Pending,VIT Vellore,2019,Staff Engineer,Strong technical background
+REF0094,STU0081,McKinsey,Priya Reddy,2025-10-20,Pending,IIT Kanpur,2022,Engineering Manager,Good cultural fit
+REF0095,STU0072,SpaceX,Priya Patel,2025-10-15,Interview Scheduled,IIIT Bangalore,2020,Principal Engineer,Needs more experience
+REF0096,STU0052,Citadel,Priya Singh,2025-11-11,Hired,Manipal Institute,2016,Principal Engineer,Needs more experience
+REF0097,STU0077,DE Shaw,Vikram Kumar,2025-10-26,Rejected,IIT Delhi,2019,Senior SDE,Referred for specific team opening
+REF0098,STU0074,Barclays,Vikram Sharma,2026-01-04,Rejected,IIT Delhi,2019,Staff Engineer,Good cultural fit
+REF0099,STU0010,Amazon,Vikram Sharma,2026-01-23,Rejected,IIT Madras,2022,Principal Engineer,Strong technical background
+REF0100,STU0088,Salesforce,Vikram Singh,2025-12-18,Interview Scheduled,IIT Kanpur,2019,Principal Engineer,Referred for specific team opening
+REF0101,STU0099,JP Morgan,Priya Singh,2025-11-09,Hired,IIT Madras,2021,Staff Engineer,Good cultural fit
+REF0102,STU0050,Bain & Company,Vikram Reddy,2025-11-28,Rejected,VIT Vellore,2015,Staff Engineer,Needs more experience
+REF0103,STU0027,Snowflake,Amit Singh,2025-11-15,Rejected,IIIT Hyderabad,2021,Tech Lead,Good cultural fit
+REF0104,STU0087,Flipkart,Sneha Sharma,2025-10-24,Rejected,IIT Kharagpur,2022,Engineering Manager,Good cultural fit
+REF0105,STU0019,JP Morgan,Amit Kumar,2026-01-25,Hired,IIT Madras,2022,Principal Engineer,Needs more experience
+REF0106,STU0028,Tesla,Sneha Singh,2026-01-22,Interview Scheduled,IIT Delhi,2023,Principal Engineer,Excellent projects portfolio
+REF0107,STU0086,Capgemini,Rahul Sharma,2025-10-11,Interview Scheduled,SRM University,2018,Tech Lead,Needs more experience
+REF0108,STU0043,CRED,Priya Patel,2025-10-04,Hired,NIT Trichy,2019,Tech Lead,Needs more experience
+REF0109,STU0067,Microsoft,Vikram Patel,2025-12-21,Pending,VIT Vellore,2018,Engineering Manager,Good cultural fit
+REF0110,STU0097,Urban Company,Priya Kumar,2026-01-15,Interview Scheduled,IIT Kanpur,2016,Staff Engineer,Excellent projects portfolio
+REF0111,STU0031,MongoDB,Vikram Reddy,2025-10-28,Interview Scheduled,BITS Pilani,2020,Staff Engineer,Referred for specific team opening
+REF0112,STU0055,Robinhood,Amit Patel,2025-10-17,Rejected,IIIT Hyderabad,2022,Staff Engineer,Strong technical background
+REF0113,STU0092,KPMG,Vikram Patel,2025-11-06,Pending,IIT Madras,2015,Principal Engineer,Referred for specific team opening
+REF0114,STU0008,DoorDash,Amit Patel,2026-01-25,Rejected,IIT Madras,2016,Staff Engineer,Excellent projects portfolio
+REF0115,STU0090,Wipro,Rahul Reddy,2025-12-06,Pending,IIT Bombay,2017,Senior SDE,Referred for specific team opening
+REF0116,STU0017,Barclays,Priya Singh,2026-01-13,Interview Scheduled,IIIT Hyderabad,2020,Tech Lead,Excellent projects portfolio
+REF0117,STU0047,Cognizant,Priya Sharma,2025-12-14,Pending,Manipal Institute,2020,Senior SDE,Strong technical background
+REF0118,STU0037,Ola,Priya Singh,2026-01-24,Interview Scheduled,NIT Trichy,2021,Staff Engineer,Referred for specific team opening
+REF0119,STU0007,Stripe,Amit Singh,2026-01-07,Hired,IIIT Bangalore,2016,Principal Engineer,Needs more experience
+REF0120,STU0067,Dropbox,Priya Sharma,2025-11-14,Interview Scheduled,NIT Surathkal,2017,Staff Engineer,Needs more experience
+REF0121,STU0043,SpaceX,Vikram Patel,2026-01-02,Hired,NIT Surathkal,2020,Engineering Manager,Excellent projects portfolio
+REF0122,STU0043,Nvidia,Amit Singh,2025-11-01,Hired,IIT Bombay,2023,Tech Lead,Strong technical background
+REF0123,STU0028,Barclays,Rahul Sharma,2025-12-24,Interview Scheduled,IIT Kanpur,2015,Senior SDE,Good cultural fit
+REF0124,STU0081,Shopify,Rahul Singh,2025-12-19,Rejected,NIT Surathkal,2016,Tech Lead,Strong technical background
+REF0125,STU0063,Barclays,Vikram Singh,2026-01-07,Interview Scheduled,IIT Kanpur,2018,Staff Engineer,Referred for specific team opening
+REF0126,STU0079,Quora,Amit Sharma,2025-12-08,Interview Scheduled,IIT Kharagpur,2016,Principal Engineer,Referred for specific team opening
+REF0127,STU0052,Cisco,Rahul Kumar,2025-11-08,Hired,IIIT Hyderabad,2020,Staff Engineer,Strong technical background
+REF0128,STU0009,Quora,Sneha Reddy,2025-10-17,Rejected,IIT Bombay,2017,Tech Lead,Excellent projects portfolio
+REF0129,STU0059,CRED,Sneha Sharma,2025-10-12,Rejected,Manipal Institute,2020,Staff Engineer,Good cultural fit
+REF0130,STU0068,Tech Mahindra,Sneha Sharma,2025-10-05,Rejected,BITS Pilani,2015,Engineering Manager,Excellent projects portfolio
+REF0131,STU0073,Snowflake,Vikram Sharma,2026-01-25,Rejected,IIT Kharagpur,2017,Tech Lead,Strong technical background
+REF0132,STU0013,Byju's,Priya Patel,2025-12-31,Pending,IIT Bombay,2018,Tech Lead,Strong technical background
+REF0133,STU0053,Byju's,Vikram Kumar,2025-11-30,Interview Scheduled,NIT Trichy,2016,Senior SDE,Referred for specific team opening
+REF0134,STU0051,Paytm,Priya Reddy,2026-01-16,Rejected,NIT Surathkal,2023,Engineering Manager,Excellent projects portfolio
+REF0135,STU0038,Stripe,Vikram Reddy,2025-12-28,Interview Scheduled,NIT Trichy,2022,Staff Engineer,Strong technical background
+REF0136,STU0026,Pinterest,Rahul Reddy,2025-10-18,Rejected,SRM University,2018,Engineering Manager,Excellent projects portfolio
+REF0137,STU0065,EY,Vikram Reddy,2026-01-13,Interview Scheduled,NIT Trichy,2016,Engineering Manager,Referred for specific team opening
+REF0138,STU0031,Twitter,Sneha Reddy,2025-10-27,Hired,IIT Madras,2018,Principal Engineer,Excellent projects portfolio
+REF0139,STU0044,Deloitte,Rahul Patel,2026-01-10,Interview Scheduled,IIIT Bangalore,2016,Principal Engineer,Excellent projects portfolio
+REF0140,STU0009,Morgan Stanley,Sneha Singh,2026-01-25,Pending,NIT Trichy,2019,Principal Engineer,Excellent projects portfolio
+REF0141,STU0098,Infosys,Amit Sharma,2025-12-26,Hired,IIIT Hyderabad,2020,Engineering Manager,Strong technical background
+REF0142,STU0096,Dropbox,Amit Kumar,2025-10-11,Interview Scheduled,IIT Madras,2016,Tech Lead,Good cultural fit
+REF0143,STU0005,Infosys,Amit Kumar,2025-10-23,Interview Scheduled,IIT Madras,2022,Engineering Manager,Good cultural fit
+REF0144,STU0100,MongoDB,Rahul Kumar,2025-12-21,Hired,IIT Kharagpur,2021,Staff Engineer,Needs more experience
+REF0145,STU0028,Unacademy,Vikram Singh,2026-01-14,Rejected,IIT Kharagpur,2015,Senior SDE,Strong technical background
+REF0146,STU0073,KPMG,Priya Kumar,2025-11-12,Rejected,IIT Bombay,2016,Tech Lead,Referred for specific team opening
+REF0147,STU0044,EY,Rahul Reddy,2025-10-05,Pending,Manipal Institute,2023,Staff Engineer,Excellent projects portfolio
+REF0148,STU0064,Accenture,Vikram Singh,2025-10-24,Rejected,SRM University,2021,Principal Engineer,Referred for specific team opening
+REF0149,STU0072,Square,Vikram Kumar,2025-10-12,Rejected,IIT Kharagpur,2022,Tech Lead,Excellent projects portfolio
+REF0150,STU0064,ServiceNow,Rahul Kumar,2025-10-31,Interview Scheduled,Manipal Institute,2018,Tech Lead,Needs more experience
